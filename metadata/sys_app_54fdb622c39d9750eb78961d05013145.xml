@@ -16,7 +16,7 @@
         <logo/>
         <menu/>
         <name>Nasaq</name>
-        <package_json/>
+        <package_json display_value="x_2226902_nasaq/x-2226902-nasaq/1.0.0/package.json" path="x_2226902_nasaq/x-2226902-nasaq/1.0.0/package.json">x_2226902_nasaq/x-2226902-nasaq/1.0.0/package.json</package_json>
         <package_resolver_version>1.0.0</package_resolver_version>
         <private>false</private>
         <restrict_table_access>false</restrict_table_access>
