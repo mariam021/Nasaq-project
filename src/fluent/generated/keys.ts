@@ -29,6 +29,14 @@ declare global {
                         table: 'sys_properties'
                         id: '3e22d73ac31d5790e0133bec050131b2'
                     }
+                    '53a70d67c3115f50eb78961d0501312f': {
+                        table: 'sys_security_acl'
+                        id: '53a70d67c3115f50eb78961d0501312f'
+                    }
+                    '57a70d67c3115f50eb78961d0501310f': {
+                        table: 'sys_security_acl'
+                        id: '57a70d67c3115f50eb78961d0501310f'
+                    }
                     '68f1533ac31d5790e0133bec0501314e': {
                         table: 'sys_properties'
                         id: '68f1533ac31d5790e0133bec0501314e'
@@ -45,6 +53,10 @@ declare global {
                         table: 'sys_properties'
                         id: '81515336c31d5790e0133bec05013143'
                     }
+                    '87a7c967c3115f50eb78961d050131b1': {
+                        table: 'sys_security_acl'
+                        id: '87a7c967c3115f50eb78961d050131b1'
+                    }
                     '8e491c27c3d91f50eb78961d0501312b': {
                         table: 'sys_security_acl'
                         id: '8e491c27c3d91f50eb78961d0501312b'
@@ -52,6 +64,10 @@ declare global {
                     bom_json: {
                         table: 'sys_module'
                         id: '7d56a50d536d4efaaae917ffc7074bb7'
+                    }
+                    cba7c967c3115f50eb78961d0501319a: {
+                        table: 'sys_security_acl'
+                        id: 'cba7c967c3115f50eb78961d0501319a'
                     }
                     da491c27c3d91f50eb78961d05013171: {
                         table: 'sys_security_acl'
@@ -76,6 +92,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '0952510663bb404fbb46af3f1447e081'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'governorate'
+                            value: 'cairo'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '0968ba9b83074de7ae8ec9679195bd95'
                         key: {
@@ -85,10 +112,26 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_db_object'
+                        id: '0ea74967c3115f50eb78961d050131e1'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                        }
+                    },
+                    {
                         table: 'sys_user_role'
                         id: '10fdb622c39d9750eb78961d05013190'
                         key: {
                             name: 'x_2226902_nasaq.admin'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '12e498d120204b7fa9812e2d66b29443'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'governorate'
+                            language: 'en'
                         }
                     },
                     {
@@ -100,12 +143,73 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '1ba70d67c3115f50eb78961d05013118'
+                        key: {
+                            sys_security_acl: '57a70d67c3115f50eb78961d0501310f'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '1e2f6d560afc4eceb612057875704464'
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'user_group'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '1f898d67c3115f50eb78961d0501318a'
+                        key: {
+                            sys_ui_section: {
+                                id: '2aa7c967c3115f50eb78961d0501310f'
+                                key: {
+                                    name: 'x_2226902_nasaq_nsq_district'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'has_idsc'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '20a264e44f02413a8a92d308023d0047'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_entity'
+                            element: 'covered_districts'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '2aa7c967c3115f50eb78961d0501310f'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            caption: 'NULL'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '2c02fdd5adf549e7b251e649e5d5694d'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'has_idsc'
                         }
                     },
                     {
@@ -178,6 +282,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '47a7c967c3115f50eb78961d050131a6'
+                        key: {
+                            sys_security_acl: 'cba7c967c3115f50eb78961d0501319a'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '52e8a904b2dd4eb0bbf8d76dc1f95205'
                         key: {
@@ -220,10 +337,31 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '5ba7c967c3115f50eb78961d050131ba'
+                        key: {
+                            sys_security_acl: '87a7c967c3115f50eb78961d050131b1'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_db_object'
                         id: '5c499827c3d91f50eb78961d05013165'
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '601849a7c3115f50eb78961d05013165'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'governorate'
                         }
                     },
                     {
@@ -256,6 +394,13 @@ declare global {
                     },
                     {
                         table: 'ua_table_licensing_config'
+                        id: '6a80c9a459c543ba9cda3f3639d8a6e5'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
                         id: '73c39fd05eba485fb7925d1dc1ea224f'
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
@@ -273,6 +418,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '75cc9f1312bd456ea8f546aae2d53d87'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'number'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '7949d827c3d91f50eb78961d050131b4'
                         key: {
@@ -283,6 +437,15 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '7d2164c00dcd4ae28e8d3070794dae4f'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_entity'
+                            element: 'covered_districts'
+                            language: 'en'
                         }
                     },
                     {
@@ -319,6 +482,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '8660fa9b67cd4bd2a2c65a082bc97749'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '8b6d582fc3d91f50eb78961d050131db'
                         key: {
@@ -347,11 +518,37 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '93898d67c3115f50eb78961d05013189'
+                        key: {
+                            sys_ui_section: {
+                                id: '2aa7c967c3115f50eb78961d0501310f'
+                                key: {
+                                    name: 'x_2226902_nasaq_nsq_district'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '95ac7d1a588e428a9e62403ab28d4258'
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'default_depth_order'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '96bbcdf8a61b44c4be0af7bb5c8ef125'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -369,6 +566,23 @@ declare global {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'parent_entity'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '9b898d67c3115f50eb78961d0501318b'
+                        key: {
+                            sys_ui_section: {
+                                id: '2aa7c967c3115f50eb78961d0501310f'
+                                key: {
+                                    name: 'x_2226902_nasaq_nsq_district'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'governorate'
+                            position: '2'
                         }
                     },
                     {
@@ -397,6 +611,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'a344e2facd3e48c387e8064312411af2'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'governorate'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'a636977d17bb43bcb09945b171271e34'
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
@@ -405,10 +627,31 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'a86f6359aec3473fb7d07fa6faff2da8'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'number'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'ac9270ae6fb746a99ed9150b71cf1dde'
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'auto_register_presence'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'afa70d67c3115f50eb78961d05013169'
+                        key: {
+                            sys_security_acl: '53a70d67c3115f50eb78961d0501312f'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -495,6 +738,26 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'f3905337fb934b62b9d8b0a0827dbe0c'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'governorate'
+                            value: 'giza'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'f65a4704e44d45ba895d878942de89e4'
+                        key: {
+                            name: 'x_2226902_nasaq_nsq_district'
+                            element: 'has_idsc'
+                            language: 'en'
                         }
                     },
                     {
