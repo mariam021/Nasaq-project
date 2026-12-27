@@ -6,6 +6,7 @@ import {
     StringColumn,
     SystemClassNameColumn,
     Table,
+    ListColumn,
 } from '@servicenow/sdk/core'
 
 export const x_2226902_nasaq_nsq_entity = Table({
@@ -24,7 +25,7 @@ export const x_2226902_nasaq_nsq_entity = Table({
         enforce_dot_walk_cross_scope_access: true,
     },
     display: 'name',
-    extensible: true,
+    extensible: false,
     index: [
         {
             name: 'index',
@@ -83,40 +84,20 @@ export const x_2226902_nasaq_nsq_entity = Table({
                 },
             },
             dropdown: 'dropdown_without_none',
-            label: [
-                {
-                    label: 'entity_category',
-                    plural: '',
-                },
-            ],
+            label: 'entity_category',
             mandatory: true,
             maxLength: 40,
         }),
         default_depth_order: IntegerColumn({
-            label: [
-                {
-                    label: 'default_depth_order',
-                    plural: '',
-                },
-            ],
+            label: 'default_depth_order',
             maxLength: 40,
         }),
         project_prefix: StringColumn({
-            label: [
-                {
-                    label: 'project_prefix',
-                    plural: '',
-                },
-            ],
+            label: 'project_prefix',
             maxLength: 10,
         }),
         parent_entity: ReferenceColumn({
-            label: [
-                {
-                    label: 'parent_entity',
-                    plural: '',
-                },
-            ],
+            label: 'parent_entity',
             maxLength: 32,
             referenceTable: 'x_2226902_nasaq_nsq_entity',
         }),
@@ -126,89 +107,60 @@ export const x_2226902_nasaq_nsq_entity = Table({
             maxLength: 80,
         }),
         name: StringColumn({
-            label: [
-                {
-                    label: 'name',
-                    plural: '',
-                },
-            ],
+            label: 'name',
             mandatory: true,
             maxLength: 120,
         }),
         user_group: ReferenceColumn({
-            label: [
-                {
-                    label: 'user_group',
-                    plural: '',
-                },
-            ],
+            label: 'user_group',
             maxLength: 32,
             referenceTable: 'sys_user_group',
         }),
         auto_register_presence: BooleanColumn({
             default: false,
-            label: [
-                {
-                    label: 'auto_register_presence',
-                    plural: '',
-                },
-            ],
+            label: 'auto_register_presence',
             mandatory: true,
             maxLength: 255,
         }),
         approval_group: ReferenceColumn({
-            label: [
-                {
-                    label: 'approval_group',
-                    plural: '',
-                },
-            ],
+            label: 'approval_group',
             mandatory: true,
             maxLength: 32,
             referenceTable: 'sys_user_group',
         }),
         entity_code: StringColumn({
-            label: [
-                {
-                    label: 'entity_code',
-                    plural: '',
-                },
-            ],
+            label: 'entity_code',
             mandatory: true,
             maxLength: 40,
             unique: true,
         }),
         approver_only: BooleanColumn({
             default: false,
-            label: [
-                {
-                    label: 'approver_only',
-                    plural: '',
-                },
-            ],
+            label: 'approver_only',
             mandatory: true,
             maxLength: 255,
         }),
         active: BooleanColumn({
             default: true,
-            label: [
-                {
-                    label: 'active',
-                    plural: '',
-                },
-            ],
+            label: 'active',
             mandatory: true,
             maxLength: 255,
         }),
         permit_validity_days: IntegerColumn({
-            label: [
-                {
-                    label: 'permit_validity_days',
-                    plural: '',
-                },
-            ],
+            label: 'permit_validity_days',
             mandatory: true,
             maxLength: 40,
         }),
+        covered_districts: ListColumn({
+            label: [
+                {
+                    label: 'covered_districts',
+                    plural: '',
+                },
+            ],
+            maxLength: 1024,
+            referenceTable: 'x_2226902_nasaq_nsq_district',
+        }),
     },
+    dbObjectId: true,
 })
