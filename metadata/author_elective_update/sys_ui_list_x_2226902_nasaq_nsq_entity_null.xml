@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="x_2226902_nasaq_nsq_entity" version="2" view="">
+        <sys_ui_list action="DELETE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_2226902_nasaq_nsq_entity</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by/>
+            <sys_created_on/>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path/>
+            <sys_id>ff1eae31c3d55350eb78961d05013161</sys_id>
+            <sys_mod_count/>
+            <sys_name>x_2226902_nasaq_nsq_entity</sys_name>
+            <sys_package display_value="nasaq" source="x_2226902_nasaq">13e0ef69c3111350eb78961d050131b6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="nasaq">13e0ef69c3111350eb78961d050131b6</sys_scope>
+            <sys_update_name/>
+            <sys_updated_by/>
+            <sys_updated_on>2026-12-24 20:53:14</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="">13e0ef69c3111350eb78961d050131b6</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_ui_list_x_2226902_nasaq_nsq_entity_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_2226902_nasaq_nsq_entity" version="2" view=""><sys_ui_list action="DELETE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_2226902_nasaq_nsq_entity</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by/><sys_created_on/><sys_domain>global</sys_domain><sys_domain_path/><sys_id>ff1eae31c3d55350eb78961d05013161</sys_id><sys_mod_count/><sys_name>x_2226902_nasaq_nsq_entity</sys_name><sys_package display_value="nasaq" source="x_2226902_nasaq">13e0ef69c3111350eb78961d050131b6</sys_package><sys_policy/><sys_scope display_value="nasaq">13e0ef69c3111350eb78961d050131b6</sys_scope><sys_update_name/><sys_updated_by/><sys_updated_on>2026-12-24 20:53:14</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>940565496</payload_hash>
+        <record_name>x_2226902_nasaq_nsq_entity</record_name>
+        <reverted_from/>
+        <source>1d616fa9c3111350eb78961d0501315f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-24 20:53:14</sys_created_on>
+        <sys_id>f22dbe2ec35d9750eb78961d050131ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2a9d4558f0000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-24 20:53:14</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>fe2dbe2e085d9750ae794fb44e63d7ec</update_guid>
+        <update_guid_history>fe2dbe2e085d9750ae794fb44e63d7ec:940565496</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:20:24</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>76bcd66ae72848809581b3b98e7a2291</sys_id>
+        <sys_metadata>c1491067c3991f50eb78961d0501318b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_entity</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">5c499827c3d91f50eb78961d05013165</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_ui_list_x_2226902_nasaq_nsq_entity_null</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_x_2226902_nasaq_nsq_entity_null">f22dbe2ec35d9750eb78961d050131ee</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:20:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
