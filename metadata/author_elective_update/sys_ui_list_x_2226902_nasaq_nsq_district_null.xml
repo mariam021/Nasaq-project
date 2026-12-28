@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="x_2226902_nasaq_nsq_district" version="2" view="">
+        <sys_ui_list_element action="DELETE">
+            <average_value>false</average_value>
+            <element>sys_created_on</element>
+            <list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>toqa.elsayed</sys_created_by>
+            <sys_created_on>2026-12-22 11:52:03</sys_created_on>
+            <sys_id>331eae31c3d55350eb78961d05013163</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>toqa.elsayed</sys_updated_by>
+            <sys_updated_on>2026-12-22 11:52:03</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="DELETE">
+            <average_value>false</average_value>
+            <element>sys_created_by</element>
+            <list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>toqa.elsayed</sys_created_by>
+            <sys_created_on>2026-12-22 11:52:03</sys_created_on>
+            <sys_id>b71eae31c3d55350eb78961d05013163</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>toqa.elsayed</sys_updated_by>
+            <sys_updated_on>2026-12-22 11:52:03</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="DELETE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>toqa.elsayed</sys_created_by>
+            <sys_created_on>2026-12-22 11:52:03</sys_created_on>
+            <sys_id>3f1eae31c3d55350eb78961d05013163</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>toqa.elsayed</sys_updated_by>
+            <sys_updated_on>2026-12-22 11:52:03</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="DELETE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>toqa.elsayed</sys_created_by>
+            <sys_created_on>2026-12-22 11:52:03</sys_created_on>
+            <sys_id>b31eae31c3d55350eb78961d05013164</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>toqa.elsayed</sys_updated_by>
+            <sys_updated_on>2026-12-22 11:52:03</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="DELETE">
+            <average_value>false</average_value>
+            <element>sys_mod_count</element>
+            <list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>toqa.elsayed</sys_created_by>
+            <sys_created_on>2026-12-22 11:52:03</sys_created_on>
+            <sys_id>3b1eae31c3d55350eb78961d05013164</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>toqa.elsayed</sys_updated_by>
+            <sys_updated_on>2026-12-22 11:52:03</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="DELETE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_2226902_nasaq_nsq_district</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by/>
+            <sys_created_on/>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path/>
+            <sys_id>83add7b1c31d5350eb78961d05013150</sys_id>
+            <sys_mod_count/>
+            <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+            <sys_package display_value="nasaq" source="x_2226902_nasaq">13e0ef69c3111350eb78961d050131b6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="nasaq">13e0ef69c3111350eb78961d050131b6</sys_scope>
+            <sys_update_name/>
+            <sys_updated_by/>
+            <sys_updated_on>2026-12-24 20:53:10</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="">13e0ef69c3111350eb78961d050131b6</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_ui_list_x_2226902_nasaq_nsq_district_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_2226902_nasaq_nsq_district" version="2" view=""><sys_ui_list_element action="DELETE"><average_value>false</average_value><element>sys_created_on</element><list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id><max_value>false</max_value><min_value>false</min_value><position>0</position><sum>false</sum><sys_created_by>toqa.elsayed</sys_created_by><sys_created_on>2026-12-22 11:52:03</sys_created_on><sys_id>331eae31c3d55350eb78961d05013163</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>toqa.elsayed</sys_updated_by><sys_updated_on>2026-12-22 11:52:03</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="DELETE"><average_value>false</average_value><element>sys_created_by</element><list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id><max_value>false</max_value><min_value>false</min_value><position>1</position><sum>false</sum><sys_created_by>toqa.elsayed</sys_created_by><sys_created_on>2026-12-22 11:52:03</sys_created_on><sys_id>b71eae31c3d55350eb78961d05013163</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>toqa.elsayed</sys_updated_by><sys_updated_on>2026-12-22 11:52:03</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="DELETE"><average_value>false</average_value><element>sys_updated_on</element><list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id><max_value>false</max_value><min_value>false</min_value><position>2</position><sum>false</sum><sys_created_by>toqa.elsayed</sys_created_by><sys_created_on>2026-12-22 11:52:03</sys_created_on><sys_id>3f1eae31c3d55350eb78961d05013163</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>toqa.elsayed</sys_updated_by><sys_updated_on>2026-12-22 11:52:03</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="DELETE"><average_value>false</average_value><element>sys_updated_by</element><list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id><max_value>false</max_value><min_value>false</min_value><position>3</position><sum>false</sum><sys_created_by>toqa.elsayed</sys_created_by><sys_created_on>2026-12-22 11:52:03</sys_created_on><sys_id>b31eae31c3d55350eb78961d05013164</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>toqa.elsayed</sys_updated_by><sys_updated_on>2026-12-22 11:52:03</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="DELETE"><average_value>false</average_value><element>sys_mod_count</element><list_id display_value="x_2226902_nasaq_nsq_entity" element="NULL" name="x_2226902_nasaq_nsq_entity" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ff1eae31c3d55350eb78961d05013161</list_id><max_value>false</max_value><min_value>false</min_value><position>4</position><sum>false</sum><sys_created_by>toqa.elsayed</sys_created_by><sys_created_on>2026-12-22 11:52:03</sys_created_on><sys_id>3b1eae31c3d55350eb78961d05013164</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>toqa.elsayed</sys_updated_by><sys_updated_on>2026-12-22 11:52:03</sys_updated_on></sys_ui_list_element><sys_ui_list action="DELETE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_2226902_nasaq_nsq_district</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by/><sys_created_on/><sys_domain>global</sys_domain><sys_domain_path/><sys_id>83add7b1c31d5350eb78961d05013150</sys_id><sys_mod_count/><sys_name>x_2226902_nasaq_nsq_district</sys_name><sys_package display_value="nasaq" source="x_2226902_nasaq">13e0ef69c3111350eb78961d050131b6</sys_package><sys_policy/><sys_scope display_value="nasaq">13e0ef69c3111350eb78961d050131b6</sys_scope><sys_update_name/><sys_updated_by/><sys_updated_on>2026-12-24 20:53:10</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>1345500403</payload_hash>
+        <record_name>x_2226902_nasaq_nsq_district</record_name>
+        <reverted_from/>
+        <source>1d616fa9c3111350eb78961d0501315f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-24 20:53:10</sys_created_on>
+        <sys_id>3d2dfa2ec35d9750eb78961d05013184</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2a9d4444b0000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-24 20:53:10</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>392dfa2ed65d9750e1471d6c6e5fce83</update_guid>
+        <update_guid_history>392dfa2ed65d9750e1471d6c6e5fce83:1345500403</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>13d7e00e9e7a43dab39a231d09963ba4</sys_id>
+        <sys_metadata>e6a7c92fc3dd1f50eb78961d0501312d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">0ea74967c3115f50eb78961d050131e1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_ui_list_x_2226902_nasaq_nsq_district_null</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_x_2226902_nasaq_nsq_district_null">3d2dfa2ec35d9750eb78961d05013184</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
