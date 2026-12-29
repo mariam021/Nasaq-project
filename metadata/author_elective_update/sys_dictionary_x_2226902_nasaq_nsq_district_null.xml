@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="DELETE" apply_defaults="true" element="" table="x_2226902_nasaq_nsq_district">
+    <sys_id>8660fa9b67cd4bd2a2c65a082bc97749</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_null</sys_update_name>
+    <active>true</active>
+    <attributes>enforce_dot_walk_cross_scope_access=true</attributes>
+    <audit>false</audit>
+    <create_roles/>
+    <delete_roles/>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <read_only>false</read_only>
+    <read_roles/>
+    <sizeclass/>
+    <text_index>false</text_index>
+    <write_roles/>
+  </sys_dictionary>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_dictionary_x_2226902_nasaq_nsq_district_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" apply_defaults="true" element="" table="x_2226902_nasaq_nsq_district">
+    <sys_id>8660fa9b67cd4bd2a2c65a082bc97749</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_null</sys_update_name>
+    <active>true</active>
+    <attributes>enforce_dot_walk_cross_scope_access=true</attributes>
+    <audit>false</audit>
+    <create_roles/>
+    <delete_roles/>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <read_only>false</read_only>
+    <read_roles/>
+    <sizeclass/>
+    <text_index>false</text_index>
+    <write_roles/>
+  </sys_dictionary>
+</record_update>]]></payload>
+        <payload_hash>1186117296</payload_hash>
+        <record_name>nsq_district</record_name>
+        <reverted_from/>
+        <source>ad1a05abc3115f50eb78961d05013142</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 15:04:23</sys_created_on>
+        <sys_id>391a45abc3115f50eb78961d05013147</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b80805c40000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 15:04:23</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>711a45abf8115f501ad0a94dd02eda47</update_guid>
+        <update_guid_history>711a45abf8115f501ad0a94dd02eda47:0,caa78967e8115f50650c18c9fb1dcf4e:-2022937436,422d3e2e805d9750532a7ac2359f383f:-222757724,2f20059eb09117501862f0e3be91f247:0,62ad93f1321d5350f7135fad495ff807:846000624</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>3070344cd5554bb6b9d095936a49bbc1</sys_id>
+        <sys_metadata>8aa78967c3115f50eb78961d0501313b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">0ea74967c3115f50eb78961d050131e1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_NULL</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_2226902_nasaq_nsq_district_null">391a45abc3115f50eb78961d05013147</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -48,7 +48,11 @@ export const x_2226902_nasaq_district = Table({
                 },
             },
             dropdown: 'dropdown_without_none',
-            label: 'Governorate',
+            label: [
+                {
+                    plural: '',
+                },
+            ],
             mandatory: true,
             maxLength: 40,
         }),
