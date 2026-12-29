@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="DELETE" apply_defaults="true" element="entity_code" table="x_2226902_nasaq_nsq_entity">
+    <sys_id>d9cb6b351eec473e90110ceea5e7373e</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_entity_entity_code</sys_update_name>
+    <active>true</active>
+    <array>false</array>
+    <attributes/>
+    <audit>false</audit>
+    <calculation/>
+    <choice/>
+    <choice_field/>
+    <choice_table/>
+    <column_label>entity_code</column_label>
+    <create_roles/>
+    <default_value/>
+    <delete_roles/>
+    <dependent/>
+    <dependent_on_field/>
+    <display>false</display>
+    <dynamic_creation/>
+    <dynamic_creation_script/>
+    <dynamic_default_value/>
+    <dynamic_ref_qual/>
+    <element>entity_code</element>
+    <element_reference>false</element_reference>
+    <formula/>
+    <function_definition/>
+    <function_field>false</function_field>
+    <internal_type>string</internal_type>
+    <mandatory>true</mandatory>
+    <max_length>40</max_length>
+    <name>x_2226902_nasaq_nsq_entity</name>
+    <primary>false</primary>
+    <read_only>false</read_only>
+    <read_only_option/>
+    <read_roles/>
+    <reference/>
+    <reference_cascade_rule/>
+    <reference_floats>false</reference_floats>
+    <reference_key/>
+    <reference_qual/>
+    <reference_qual_condition/>
+    <spell_check>false</spell_check>
+    <table_reference>false</table_reference>
+    <text_index>false</text_index>
+    <unique>true</unique>
+    <use_dependent_field>false</use_dependent_field>
+    <use_dynamic_default>false</use_dynamic_default>
+    <use_reference_qualifier>simple</use_reference_qualifier>
+    <virtual/>
+    <virtual_type>script</virtual_type>
+    <widget/>
+    <write_roles/>
+    <xml_view>false</xml_view>
+  </sys_dictionary>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_dictionary_x_2226902_nasaq_nsq_entity_entity_code</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" apply_defaults="true" element="entity_code" table="x_2226902_nasaq_nsq_entity">
+    <sys_id>d9cb6b351eec473e90110ceea5e7373e</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_entity_entity_code</sys_update_name>
+    <active>true</active>
+    <array>false</array>
+    <attributes/>
+    <audit>false</audit>
+    <calculation/>
+    <choice/>
+    <choice_field/>
+    <choice_table/>
+    <column_label>entity_code</column_label>
+    <create_roles/>
+    <default_value/>
+    <delete_roles/>
+    <dependent/>
+    <dependent_on_field/>
+    <display>false</display>
+    <dynamic_creation/>
+    <dynamic_creation_script/>
+    <dynamic_default_value/>
+    <dynamic_ref_qual/>
+    <element>entity_code</element>
+    <element_reference>false</element_reference>
+    <formula/>
+    <function_definition/>
+    <function_field>false</function_field>
+    <internal_type>string</internal_type>
+    <mandatory>true</mandatory>
+    <max_length>40</max_length>
+    <name>x_2226902_nasaq_nsq_entity</name>
+    <primary>false</primary>
+    <read_only>false</read_only>
+    <read_only_option/>
+    <read_roles/>
+    <reference/>
+    <reference_cascade_rule/>
+    <reference_floats>false</reference_floats>
+    <reference_key/>
+    <reference_qual/>
+    <reference_qual_condition/>
+    <spell_check>false</spell_check>
+    <table_reference>false</table_reference>
+    <text_index>false</text_index>
+    <unique>true</unique>
+    <use_dependent_field>false</use_dependent_field>
+    <use_dynamic_default>false</use_dynamic_default>
+    <use_reference_qualifier>simple</use_reference_qualifier>
+    <virtual/>
+    <virtual_type>script</virtual_type>
+    <widget/>
+    <write_roles/>
+    <xml_view>false</xml_view>
+  </sys_dictionary>
+</record_update>]]></payload>
+        <payload_hash>63588610</payload_hash>
+        <record_name>Nsq Entity.entity_code</record_name>
+        <reverted_from/>
+        <source>97f1e067c31d1f50eb78961d0501316d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 12:09:12</sys_created_on>
+        <sys_id>f7f12467c31d1f50eb78961d05013171</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b767a4110000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 12:09:12</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>33f12467731d1f50780b8da725b10971</update_guid>
+        <update_guid_history>33f12467731d1f50780b8da725b10971:0,db5c98ababd91f50fb2ef571ef4446a6:-41049528,770b502b41d91f50d8f23b4b87b2c426:-203582075,a94a58a7f0d91f505290c88aa20048c6:2067878614,154a58a79bd91f5032593ef1ba7eaab6:-1658392458,d14a58a714d91f5031699a3e0e6b3369:1871658560,1b2d326e405d9750842597364e0a2b76:-413332699,f320459eca911750d11ff1ee5a833d2a:0,1e2977026dd9d350a51e6f2a3b8f6d34:409283010,2fb2d3314ad95350de89cf92bb895c16:641849378,6041977d98995350442ed435c8cf7851:881622955,5c41977d6099535095be3c06b35b2835:-1485313623,4441577d64995350ce8fe90d11aeca59:445629324</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:20:28</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>0dc3608408d848c4849d804189b406a4</sys_id>
+        <sys_metadata>d14a58a7c3d91f50eb78961d05013157</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>entity_code</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">5c499827c3d91f50eb78961d05013165</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_entity_entity_code</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_2226902_nasaq_nsq_entity_entity_code">f7f12467c31d1f50eb78961d05013171</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:20:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+  <sys_security_acl action="DELETE" apply_defaults="true">
+    <sys_id>cba7c967c3115f50eb78961d0501319a</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_security_acl_cba7c967c3115f50eb78961d0501319a</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition/>
+    <decision_type>allow</decision_type>
+    <description>Allow create for records in x_2226902_nasaq_nsq_district, for users with role x_2226902_nasaq.admin.</description>
+    <local_or_existing>Existing</local_or_existing>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <operation display_value="create">create</operation>
+    <script/>
+    <security_attribute/>
+    <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+    <type>record</type>
+  </sys_security_acl>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_security_acl_cba7c967c3115f50eb78961d0501319a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+  <sys_security_acl action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>cba7c967c3115f50eb78961d0501319a</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_security_acl_cba7c967c3115f50eb78961d0501319a</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition/>
+    <decision_type>allow</decision_type>
+    <description>Allow create for records in x_2226902_nasaq_nsq_district, for users with role x_2226902_nasaq.admin.</description>
+    <local_or_existing>Existing</local_or_existing>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <operation display_value="create">create</operation>
+    <script/>
+    <security_attribute/>
+    <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+    <type>record</type>
+  </sys_security_acl>
+</record_update>]]></payload>
+        <payload_hash>-644889905</payload_hash>
+        <record_name>x_2226902_nasaq_nsq_district</record_name>
+        <reverted_from/>
+        <source>ad1a05abc3115f50eb78961d05013142</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 15:04:25</sys_created_on>
+        <sys_id>661a85abc3115f50eb78961d050131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b8080f200000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 15:04:25</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>ae1a85ab82115f50b42e7a68ad0ce2cd</update_guid>
+        <update_guid_history>ae1a85ab82115f50b42e7a68ad0ce2cd:0,83a7c967a9115f50f47e6cb6e4d953a0:127207464</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>03b182291312435c81a18fffd2449129</sys_id>
+        <sys_metadata>cba7c967c3115f50eb78961d0501319a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">8aa78967c3115f50eb78961d0501313b</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_security_acl_cba7c967c3115f50eb78961d0501319a</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_cba7c967c3115f50eb78961d0501319a">661a85abc3115f50eb78961d050131ce</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

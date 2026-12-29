@@ -33,14 +33,26 @@ declare global {
                         table: 'sys_properties'
                         id: '2e02d33ac31d5790e0133bec0501319a'
                     }
+                    '306e2b7bc39ddf50eb78961d0501317a': {
+                        table: 'sys_app_module'
+                        id: '306e2b7bc39ddf50eb78961d0501317a'
+                    }
                     '3149d827c3d91f50eb78961d05013197': {
                         table: 'sys_security_acl'
                         id: '3149d827c3d91f50eb78961d05013197'
                         deleted: true
                     }
+                    '354dabf7c39ddf50eb78961d050131de': {
+                        table: 'sys_app_module'
+                        id: '354dabf7c39ddf50eb78961d050131de'
+                    }
                     '3e22d73ac31d5790e0133bec050131b2': {
                         table: 'sys_properties'
                         id: '3e22d73ac31d5790e0133bec050131b2'
+                    }
+                    '4bdd6b3bc39ddf50eb78961d0501317d': {
+                        table: 'sys_app_module'
+                        id: '4bdd6b3bc39ddf50eb78961d0501317d'
                     }
                     '53a70d67c3115f50eb78961d0501312f': {
                         table: 'sys_security_acl'
@@ -56,9 +68,17 @@ declare global {
                         table: 'sys_security_acl'
                         id: '632999f7c39d9f50eb78961d050131cb'
                     }
+                    '64478b37c399df50eb78961d05013118': {
+                        table: 'sys_security_acl'
+                        id: '64478b37c399df50eb78961d05013118'
+                    }
                     '68f1533ac31d5790e0133bec0501314e': {
                         table: 'sys_properties'
                         id: '68f1533ac31d5790e0133bec0501314e'
+                    }
+                    '7272ff40c3e95390eb78961d050131e1': {
+                        table: 'sys_ui_related_list'
+                        id: '7272ff40c3e95390eb78961d050131e1'
                     }
                     '737117f6c31d5790e0133bec050131a2': {
                         table: 'sys_properties'
@@ -86,6 +106,10 @@ declare global {
                         id: '87a7c967c3115f50eb78961d050131b1'
                         deleted: true
                     }
+                    '8947cb37c399df50eb78961d05013136': {
+                        table: 'sys_security_acl'
+                        id: '8947cb37c399df50eb78961d05013136'
+                    }
                     '8e491c27c3d91f50eb78961d0501312b': {
                         table: 'sys_security_acl'
                         id: '8e491c27c3d91f50eb78961d0501312b'
@@ -95,9 +119,21 @@ declare global {
                         table: 'sys_security_acl'
                         id: 'a72999f7c39d9f50eb78961d05013178'
                     }
+                    b4478b37c399df50eb78961d05013193: {
+                        table: 'sys_security_acl'
+                        id: 'b4478b37c399df50eb78961d05013193'
+                    }
+                    b4c57bf7c3dddf50eb78961d05013103: {
+                        table: 'sys_app_module'
+                        id: 'b4c57bf7c3dddf50eb78961d05013103'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '7d56a50d536d4efaaae917ffc7074bb7'
+                    }
+                    c231f7bfc39ddf50eb78961d05013149: {
+                        table: 'sys_security_acl'
+                        id: 'c231f7bfc39ddf50eb78961d05013149'
                     }
                     cba7c967c3115f50eb78961d0501319a: {
                         table: 'sys_security_acl'
@@ -113,9 +149,21 @@ declare global {
                         table: 'sys_properties'
                         id: 'edd19ff6c31d5790e0133bec0501311f'
                     }
+                    f68ca7b7c39ddf50eb78961d05013150: {
+                        table: 'sys_app_application'
+                        id: 'f68ca7b7c39ddf50eb78961d05013150'
+                    }
                     f72999f7c39d9f50eb78961d050131f8: {
                         table: 'sys_security_acl'
                         id: 'f72999f7c39d9f50eb78961d050131f8'
+                    }
+                    f8478b37c399df50eb78961d050131bf: {
+                        table: 'sys_security_acl'
+                        id: 'f8478b37c399df50eb78961d050131bf'
+                    }
+                    fe72ff40c3e95390eb78961d050131e3: {
+                        table: 'sys_ui_related_list_entry'
+                        id: 'fe72ff40c3e95390eb78961d050131e3'
                     }
                     package_json: {
                         table: 'sys_module'
@@ -200,6 +248,7 @@ declare global {
                     {
                         table: 'sys_dictionary'
                         id: '08681b0b6db148708301cca722eda77e'
+                        deleted: true
                         key: {
                             name: 'x_2226902_nasaq_district'
                             element: 'has_idcs'
@@ -313,6 +362,42 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '117a7300c32d5390eb78961d0501319b'
+                        key: {
+                            list_id: {
+                                id: '597a7300c32d5390eb78961d0501315a'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'x_2226902_nasaq_street'
+                                }
+                            }
+                            element: 'created_by_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '11edeb48c3a95390eb78961d05013183'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'entity'
+                            position: '1'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '12e498d120204b7fa9812e2d66b29443'
                         deleted: true
@@ -350,6 +435,42 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '157a7300c32d5390eb78961d0501319a'
+                        key: {
+                            list_id: {
+                                id: '597a7300c32d5390eb78961d0501315a'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'x_2226902_nasaq_street'
+                                }
+                            }
+                            element: 'depth_order'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '15edeb48c3a95390eb78961d05013188'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'active'
+                            position: '7'
                         }
                     },
                     {
@@ -412,6 +533,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '19edeb48c3a95390eb78961d05013186'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'deactivation_reason'
+                            position: '5'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '19ff24147c794911bcd4c2d2c52792a1'
                         key: {
@@ -460,6 +599,41 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_street'
                             col_name_string: 'district,name,locality'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '1dedeb48c3a95390eb78961d05013184'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'source'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '1dedeb48c3a95390eb78961d05013190'
+                        key: {
+                            sys_ui_section: {
+                                id: '49edab48c3a95390eb78961d050131fa'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'Notes & Activity'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'field_notes'
+                            position: '0'
                         }
                     },
                     {
@@ -535,6 +709,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '29bdc30f11584aaa9940fd16d4c9899f'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'active'
+                            position: '8'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '2a537250fe8a48b98d763aab51ae14eb'
                         key: {
@@ -603,6 +800,29 @@ declare global {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'active'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '2f2020c9ac9842f091e1ca0b1d177edf'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'street'
+                            position: '1'
                         }
                     },
                     {
@@ -835,11 +1055,65 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: '49edab48c3a95390eb78961d050131fa'
+                        key: {
+                            name: 'x_2226902_nasaq_street_entity_presence'
+                            caption: 'Notes & Activity'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '4c1643c2f6d34d05ad90c1039ee8c13f'
                         key: {
                             name: 'x_2226902_nasaq_street'
                             element: 'locality'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: '4dedab48c3a95390eb78961d050131fc'
+                        key: {
+                            name: 'x_2226902_nasaq_street_entity_presence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '4f5e83fe12a04bd7a114ab186c7a9e3c'
+                        key: {
+                            name: 'x_2226902_nasaq_district'
+                            element: 'has_idsc'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '52c733c8c3e95390eb78961d05013134'
+                        key: {
+                            sys_ui_section: {
+                                id: '10474bf7c359df50eb78961d050131f5'
+                                key: {
+                                    name: 'x_2226902_nasaq_street'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'locality'
+                            position: '2'
                         }
                     },
                     {
@@ -933,6 +1207,23 @@ declare global {
                         id: '58fdb622c39d9750eb78961d0501319c'
                         key: {
                             name: 'x_2226902_nasaq.user'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: '597a7300c32d5390eb78961d0501315a'
+                        key: {
+                            name: 'x_2226902_nasaq_street_entity_presence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'x_2226902_nasaq_street'
                         }
                     },
                     {
@@ -1039,7 +1330,7 @@ declare global {
                     {
                         table: 'sys_choice_set'
                         id: '601849a7c3115f50eb78961d05013165'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'x_2226902_nasaq_nsq_district'
                             element: 'governorate'
@@ -1197,6 +1488,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '755c62f5717f41ad98a79458dd37f94d'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'deactivation_reason'
+                            position: '6'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '75cc9f1312bd456ea8f546aae2d53d87'
                         deleted: true
@@ -1213,6 +1527,13 @@ declare global {
                             name: 'x_2226902_nasaq_street'
                             element: 'number'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '781603aab2074047b4a931dab1e50a34'
+                        key: {
+                            name: 'x_2226902_nasaq_street_entity_presence'
                         }
                     },
                     {
@@ -1312,6 +1633,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '809ab84865304304a2a676e6417df950'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'entity'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '81d5123000604d36a0a7e80b56763df5'
                         deleted: true
@@ -1321,6 +1665,29 @@ declare global {
                             value: 'utility'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '81f95e2f3a5a428787a2cedc5f81158e'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '9'
                         }
                     },
                     {
@@ -1385,7 +1752,7 @@ declare global {
                     {
                         table: 'sys_choice_set'
                         id: '8b6d582fc3d91f50eb78961d050131db'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'entity_category'
@@ -1461,6 +1828,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '91edeb48c3a95390eb78961d05013182'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'street'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '92fdbf466c8e4512a714ce61372bacf6'
                         deleted: true
@@ -1533,6 +1918,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '95edeb48c3a95390eb78961d05013187'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'created_by_entity'
+                            position: '6'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '967c47bfc399df50eb78961d0501313a'
                         key: {
@@ -1571,6 +1974,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '997a7300c32d5390eb78961d0501319a'
+                        key: {
+                            list_id: {
+                                id: '597a7300c32d5390eb78961d0501315a'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'x_2226902_nasaq_street'
+                                }
+                            }
+                            element: 'source'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '99d7a954401e416f885bcd60731fbe2a'
                         key: {
@@ -1583,6 +2004,41 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_street'
                             col_name_string: 'public_highway,district'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '99edeb48c3a95390eb78961d05013185'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '99edeb48c3a95390eb78961d05013191'
+                        key: {
+                            sys_ui_section: {
+                                id: '49edab48c3a95390eb78961d050131fa'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'Notes & Activity'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'activity.xml'
+                            position: '1'
                         }
                     },
                     {
@@ -1637,6 +2093,88 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_nsq_entity'
                             col_name_string: 'user_group'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '9cfbe0f1c3af4ba9a6bf145ac34112d2'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'source'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '9d7a7300c32d5390eb78961d05013199'
+                        key: {
+                            list_id: {
+                                id: '597a7300c32d5390eb78961d0501315a'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'x_2226902_nasaq_street'
+                                }
+                            }
+                            element: 'entity'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '9dd30359259f488ebd161c1a0373e56e'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '9dedeb48c3a95390eb78961d05013183'
+                        deleted: false
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'depth_order'
+                            position: '2'
                         }
                     },
                     {
@@ -1833,6 +2371,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: 'bbbf2e0dca1d4c0e98bbf32f57e04033'
+                        key: {
+                            name: 'x_2226902_nasaq_street'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'bc0a9a48423a41fd8e7a60bba88839f6'
                         key: {
@@ -1889,6 +2434,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: 'c1edeb48c3a95390eb78961d0501315b'
+                        key: {
+                            sys_ui_form: {
+                                id: '4dedab48c3a95390eb78961d050131fc'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c2496143daad48a7acc17c5cdd51d4e4'
                         key: {
@@ -1905,6 +2473,15 @@ declare global {
                             value: 'initial_district_load'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'c6027475ad604f8cbb4220bc5053b633'
+                        key: {
+                            name: 'x_2226902_nasaq_district'
+                            element: 'has_idsc'
+                            language: 'en'
                         }
                     },
                     {
@@ -1954,6 +2531,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: 'cdedeb48c3a95390eb78961d0501315c'
+                        key: {
+                            sys_ui_form: {
+                                id: '4dedab48c3a95390eb78961d050131fc'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '49edab48c3a95390eb78961d050131fa'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'Notes & Activity'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'd0474bf7c359df50eb78961d050131fb'
                         key: {
@@ -1977,6 +2577,23 @@ declare global {
                             name: 'x_2226902_nasaq_district'
                             element: 'governorate'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'd2c733c8c3e95390eb78961d05013133'
+                        key: {
+                            sys_ui_section: {
+                                id: '10474bf7c359df50eb78961d050131f5'
+                                key: {
+                                    name: 'x_2226902_nasaq_street'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '1'
                         }
                     },
                     {
@@ -2073,6 +2690,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'd92649d535de46418107ff1e84b4e271'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'd9cb6b351eec473e90110ceea5e7373e'
                         deleted: true
@@ -2088,6 +2728,29 @@ declare global {
                             name: 'x_2226902_nasaq_entity'
                             element: 'NULL'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'dbd4ddc3a3ee4891837afe036a19c2b4'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'depth_order'
+                            position: '3'
                         }
                     },
                     {
@@ -2114,6 +2777,29 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_entity'
                             col_name_string: 'user_group'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'de6c7cbb28544c718615e316b92e6b5b'
+                        deleted: true
+                        key: {
+                            sys_ui_section: {
+                                id: '613137bbc39ddf50eb78961d050131a1'
+                                key: {
+                                    name: 'x_2226902_nasaq_street_entity_presence'
+                                    caption: 'NULL'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'created_by_entity'
+                            position: '7'
                         }
                     },
                     {
