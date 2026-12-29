@@ -48,19 +48,15 @@ export const x_2226902_nasaq_district = Table({
                 },
             },
             dropdown: 'dropdown_without_none',
-            label: [
-                {
-                    plural: '',
-                },
-            ],
+            label: 'Governorate',
             mandatory: true,
             maxLength: 40,
         }),
-        has_idcs: BooleanColumn({
+        has_idsc: BooleanColumn({
             default: true,
             label: [
                 {
-                    label: 'Has IDCS',
+                    label: 'Has IDSC',
                     plural: '',
                 },
             ],
@@ -68,4 +64,5 @@ export const x_2226902_nasaq_district = Table({
             maxLength: 255,
         }),
     },
+    dbObjectId: true,
 })
