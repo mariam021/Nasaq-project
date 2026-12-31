@@ -181,6 +181,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '01b0f3bad44c4d4f99c677a7ba87c7f3'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'request'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '02313bbfc39ddf50eb78961d0501311d'
                         key: {
@@ -200,6 +208,25 @@ declare global {
                             name: 'x_2226902_nasaq_entity'
                             element: 'project_prefix'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '029f9a38c3659790eb78961d0501317a'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'state'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '03af5ebcc3659790eb78961d050131dd'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'state'
+                            value: '20'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -255,12 +282,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '08712c6fe39e4449aa9b635021c86b28'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'dig_length_m'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: '088d4377f15f49a2bfbe77b3a658dfe4'
                         deleted: true
                         key: {
                             logical_table_name: 'x_2226902_nasaq_nsq_entity'
                             col_name_string: 'approval_group'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '08bc9ef4c3659790eb78961d0501314c'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
                         }
                     },
                     {
@@ -287,6 +330,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '0bcd27b526f7408dbed8efe5180a6b1c'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'to_landmark'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '0d7df18432d349a8904293e41ab088a0'
                         key: {
                             name: 'x_2226902_nasaq_district'
@@ -301,6 +353,19 @@ declare global {
                             name: 'x_2226902_nasaq_entity'
                             element: 'approver_only'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '0dbcdef4c3659790eb78961d05013146'
+                        key: {
+                            sys_security_acl: '74bcdef4c3659790eb78961d0501313d'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -344,6 +409,17 @@ declare global {
                                 }
                             }
                             sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '1050b170c3219790eb78961d05013129'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_map_type'
+                            value: 'sketch_by_hand'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -399,6 +475,24 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '12137fbe2e814e3cbdef95436b079938'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'breached'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '12b800332b6941d4a6ca8267ea3ebeba'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'reporting_entity'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '12e498d120204b7fa9812e2d66b29443'
                         deleted: true
                         key: {
@@ -409,10 +503,35 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: '13185729236946f3884f91edc39d8724'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'work_days'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: '1323ac36abeb49e8b9e3103bbcf15c8f'
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'auto_register_presence'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '13880929b8a84f18ab32e5e6bf042121'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'actual_start_date'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '14900efbbaae4b82a4c4c3cf79ca57f6'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                            language: 'en'
                         }
                     },
                     {
@@ -453,6 +572,17 @@ declare global {
                                 }
                             }
                             element: 'depth_order'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '15c1d0e5f78348cd95a52cd432abf77a'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
+                            value: 'pending'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -533,6 +663,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '19a5697b2cfb4d7383dc81ab08bcd630'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                            value: 'unauthorized_digging'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '19edeb48c3a95390eb78961d05013186'
                         deleted: false
@@ -585,6 +726,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice_set'
+                        id: '1be96534c3ed5790eb78961d0501318b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '1becaae72d0c4e3dac85b1593671c9b5'
                         key: {
@@ -599,6 +748,25 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_street'
                             col_name_string: 'district,name,locality'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '1c3838a634164b128b1d8b0e03760a90'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'escalated_14d'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '1c5beb8dc30b40a7a6dbda487aa7ad5b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
+                            value: 'emergency'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -675,6 +843,25 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: '206cd2e564de45df8bbd5b9061c7ccda'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'permit_expiry_date'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '207dc4737cef43c1bbc9b9940a504470'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
+                            value: 'cancelled'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: '20a264e44f02413a8a92d308023d0047'
                         deleted: true
                         key: {
@@ -693,10 +880,64 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: '2146873e82a1420cb2b5541a56c397fd'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '2169adeaa4a347d98f3a702a6aafbf7b'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '22af42d9f1ca4d61bacc8729004fede7'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '23c64df4c3e95790eb78961d050131e2'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '60'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '2438b2db234d4ec9bb31564a11e85d86'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_map_type'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: '249a2a88a45b41acb37ec9002cf42bbf'
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '26a95cadb72046f2afca6f07ceff522b'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'request'
+                            language: 'en'
                         }
                     },
                     {
@@ -737,6 +978,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'source'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '2a9597820b1e4f36b5e275b6bf351ca0'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'street'
                         }
                     },
                     {
@@ -793,6 +1042,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '2ce64138c3e95790eb78961d050131d9'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '70'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '2dd429b635074766919e6fac3b06a550'
                         deleted: true
@@ -800,6 +1060,21 @@ declare global {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'active'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '2e7cca34c3e19790eb78961d05013135'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '2ef0925e3cf4471f8c62ad76d58dd8c5'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'extension_count'
                         }
                     },
                     {
@@ -869,6 +1144,32 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '308cf0b4e8aa410495966b6973369e58'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'actual_start_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '30e7cc9de6054c7ebafd5e7334c2137f'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'breach_clear_reason'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '31507d9039ef4a41af7bc81dbb3c7cbc'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'decision_date'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: '3181f7d5baf043ed9c094ae50ccfe99d'
                         key: {
@@ -904,11 +1205,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '347b0ff067d94ef2a7616c49c25dd33b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'district'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '351fdae9a80742429089364eee442557'
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'entity_code'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '364d92cad4e64c4ba7b777ea200487c4'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'street'
+                            language: 'en'
                         }
                     },
                     {
@@ -923,12 +1242,29 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '366ab73563b0499bbe2f250b5fad43d1'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'resolution_notes'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '36743d32780244299c8048705a5012cd'
                         deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'default_depth_order'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '38207d30c3219790eb78961d050131d5'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_map_type'
                         }
                     },
                     {
@@ -953,6 +1289,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '3a7b31d208ee438aa6436542d3a87c39'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'entity'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '3c8b85afdcb047b7868009f33e2e120d'
                         key: {
@@ -970,11 +1314,57 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '3d8f61679c7745c19b41cfcf8e19d890'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'handover_notes'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '3e38924c3161458ba66fb874c0b669c3'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '3e91c2bf88004e9a869820c59bbbebad'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'is_emergency'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '3f8f59d1625a476081660072744770fa'
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '3f8fe24a2a4646dd8ea6c4af9983e815'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                            value: 'contractor_delay'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '401cb8176e544e47b4175f1e0e8ee7a8'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_image'
+                            language: 'en'
                         }
                     },
                     {
@@ -984,6 +1374,48 @@ declare global {
                             name: 'x_2226902_nasaq_street'
                             element: 'asphalt_layers'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '40e22ab4c3a59790eb78961d05013100'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'short_description'
+                            position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '40e2e6b4c3a59790eb78961d050131f9'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_to'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '42a97454a89640c1b7f085c902573205'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
                         }
                     },
                     {
@@ -997,6 +1429,23 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '44e2e6b4c3a59790eb78961d050131fe'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'parent'
+                            position: '7'
                         }
                     },
                     {
@@ -1032,12 +1481,47 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '45a5e7c0d60447dbba0789830f19c422'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '45ff2930c3219790eb78961d050131a0'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_map_type'
+                            value: '2d_gis'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '476dda8ebe2e40428479b3574b260359'
                         deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'approval_group'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '477c0e70c3e19790eb78961d050131c9'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            caption: 'NULL'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
                         }
                     },
                     {
@@ -1052,6 +1536,23 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '48e2e6b4c3a59790eb78961d050131fc'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'priority'
+                            position: '5'
                         }
                     },
                     {
@@ -1078,6 +1579,40 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '4ce22ab4c3a59790eb78961d05013101'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'work_notes'
+                            position: '11'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '4ce2e6b4c3a59790eb78961d050131fa'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'active'
+                            position: '3'
+                        }
+                    },
+                    {
                         table: 'sys_ui_form'
                         id: '4dedab48c3a95390eb78961d050131fc'
                         key: {
@@ -1097,6 +1632,32 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_district'
                             element: 'has_idsc'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '4f946402030e49f29a0264ca838c0ebe'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'estimated_end_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '4fddea4676644085b523e9d16e0e0830'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '5017de2ba110472a8b8af390ca1ed209'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'rejection_reason'
                         }
                     },
                     {
@@ -1126,6 +1687,14 @@ declare global {
                             value: 'district'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '5356d40120944ce0a1cb39426fdcdfde'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'breached'
                         }
                     },
                     {
@@ -1242,6 +1811,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '5ab1d68439a448f4b1293fa965cb14db'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'extension_count'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '5b89c1f7d05a43758add92f2adfcda28'
                         key: {
                             name: 'x_2226902_nasaq_street'
@@ -1294,6 +1872,28 @@ declare global {
                         deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '5da242ca99674243a00847adc97ed8e4'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
+                            value: 'rejected'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '5de5c1b4c3e95790eb78961d05013129'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '10'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -1352,12 +1952,100 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '61736ff4c5924309bdce0866145ac928'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'street'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '62932238c3a59790eb78961d05013192'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_to'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '62932238c3a59790eb78961d05013199'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assignment_group'
+                            position: '9'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '62b84c46c0344c7f91d48fb41eab996a'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '632394ad98f74836ac6c94359ac615f7'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'handover_notes'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '637c0e34c3e19790eb78961d05013157'
+                        key: {
+                            sys_security_acl: '2b7c0e34c3e19790eb78961d0501314d'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '6388b687187046de87d02c387f3fa37f'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_map_type'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: '646087a1a2244182b41e7f008f2f4a49'
                         deleted: true
                         key: {
                             logical_table_name: 'x_2226902_nasaq_nsq_entity'
                             col_name_string: 'sys_class_name'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '6472193d0c60427996d2b2d701a12adc'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
                         }
                     },
                     {
@@ -1370,6 +2058,34 @@ declare global {
                             value: 'petroleum'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '65b689f4c3e95790eb78961d05013137'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '50'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '66932238c3a59790eb78961d05013197'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '7'
                         }
                     },
                     {
@@ -1387,6 +2103,14 @@ declare global {
                             name: 'x_2226902_nasaq_street'
                             element: 'has_fire_lines'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '67d8c26548f64977b436eef065236697'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'approval_round'
                         }
                     },
                     {
@@ -1426,11 +2150,53 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '6a059238c3259790eb78961d050131b2'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'assignment_group'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '6a80c9a459c543ba9cda3f3639d8a6e5'
                         deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_district'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '6a932238c3a59790eb78961d05013195'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '6a932238c3a59790eb78961d0501319c'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'description'
+                            position: '13'
                         }
                     },
                     {
@@ -1443,11 +2209,72 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '6e932238c3a59790eb78961d05013193'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'status'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '6e932238c3a59790eb78961d0501319a'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '11'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '6ebe6c20883942f8b849c4a1cb1e95c9'
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'deactivation_reason'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '6ec145846ef14520944b617e09a4c8b2'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '6ef6668e5c2241eb8767b7048574b2b3'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'estimated_start_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '71e9332ba73c4ed597b34b570eed65e4'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'rejection_reason'
                             language: 'en'
                         }
                     },
@@ -1466,6 +2293,14 @@ declare global {
                         deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '745c46cde46848efaf94e537069bac22'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'actual_end_date'
                         }
                     },
                     {
@@ -1512,6 +2347,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '7587eadd93994b6faac1d9f58ebce835'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'entity'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '75cc9f1312bd456ea8f546aae2d53d87'
                         deleted: true
                         key: {
@@ -1530,10 +2374,38 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '76c2e2e7869e45739b299c0c6d865b03'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
+                            value: 'maintenance'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '77f79e8c16e749548f5dfb0db4ff184c'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'cancellation_reason'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '781603aab2074047b4a931dab1e50a34'
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '78268934c3e95790eb78961d050131ae'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
                         }
                     },
                     {
@@ -1568,6 +2440,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '7b5f56bcc3659790eb78961d0501311c'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'state'
+                            value: '10'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '7c478b37c399df50eb78961d0501317b'
                         key: {
@@ -1581,11 +2464,33 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '7c62cb78e03d4bbd809ccce749b8c310'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'entity'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: '7c9786a0086a4641b75d6bfb50e5caf0'
                         key: {
                             logical_table_name: 'x_2226902_nasaq_street_entity_presence'
                             col_name_string: 'street,entity'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '7cd0c53cc3a95790eb78961d0501312d'
+                        key: {
+                            sys_security_acl: '34d0853cc3a95790eb78961d050131a3'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -1603,6 +2508,15 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'covered_districts'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '7de692d08acd487984666e97782b63c3'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'street'
                             language: 'en'
                         }
                     },
@@ -1691,12 +2605,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice_set'
+                        id: '8301bdb0c3219790eb78961d0501313e'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '84562038dd0241ca81351e87535c1097'
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'source'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '856101931eb244cd8e18fb78430b34fa'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'approver'
                         }
                     },
                     {
@@ -1750,12 +2680,45 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '8b4e70c78c2140e8bad24dc4e8ad8567'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'district'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '8b6d582fc3d91f50eb78961d050131db'
                         deleted: false
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '8c8d78fd896a438ab2f7fec71e32f8f9'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'excavation_request'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '8caa62d9a1cb446682aa89c04f628cf5'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'district'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '8d429a5a39ce40c8bbc0b2cfa389a4b1'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'dig_length_m'
                         }
                     },
                     {
@@ -1876,6 +2839,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '9394b81699b242c1975d7fb5d7763343'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'approval_round'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '943b1dbbc39d9f50eb78961d0501312f'
                         key: {
@@ -1906,6 +2878,56 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_street'
                             element: 'length_m'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '94cf12fcc3659790eb78961d0501311d'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'state'
+                            value: '40'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '955645b4c3e95790eb78961d05013188'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '20'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '95661aff5039407d8864885f054574db'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'from_landmark'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '958605f4c3e95790eb78961d050131dc'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '30'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '958aafba4b494ca8aa7db9e92ef1ce2c'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'extension_reason'
                         }
                     },
                     {
@@ -1954,6 +2976,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '96f5c3148ed84fc5a2a6b482dcf009f9'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'decision_date'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '9705dca5f6f14e00aafbac353c61e054'
                         key: {
@@ -1971,6 +3002,17 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'approval_group'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '98515e0d2f5644c39632fd384c74dccd'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
+                            value: 'pending'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -2039,6 +3081,17 @@ declare global {
                             }
                             element: 'activity.xml'
                             position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '9ab0e1f8ace64298876f1b30cc5e1c15'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
+                            value: 'cable_line_installation'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -2119,6 +3172,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '9d458934c3e95790eb78961d05013171'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                        }
+                    },
+                    {
                         table: 'sys_ui_list_element'
                         id: '9d7a7300c32d5390eb78961d05013199'
                         key: {
@@ -2196,12 +3257,64 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: 'a0403170c3219790eb78961d05013182'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_map_type'
+                            value: '3d_bim_as_built'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'a31e716a04e644b9b372a094e27da946'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
+                            value: 'handover_accepted'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'a344e2facd3e48c387e8064312411af2'
                         deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_district'
                             element: 'governorate'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'a46370266a5b4e8e8f0a2a0bb8eb1424'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
+                            value: 'rework_required'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'a569e25d1f9e4704a19b1723a08192fb'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                            value: 'utility_damage'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: 'a5a06e30c3a59790eb78961d05013191'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'description'
                         }
                     },
                     {
@@ -2220,6 +3333,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'sys_class_name'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'a6a67e619b10400395f5c891db9b2206'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'breach_clear_reason'
                         }
                     },
                     {
@@ -2296,6 +3417,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'b152307b12544307bbcc72ac9ec3e2ca'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'entity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'b2fae13564bf42c3a88e63022731d3fd'
                         key: {
                             name: 'x_2226902_nasaq_entity'
@@ -2311,6 +3440,22 @@ declare global {
                             value: 'auto_request_completion'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: 'b3c0453cc3a95790eb78961d050131f0'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'b46161b8141849eb860e188c28a3ea6f'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'escalated_14d'
+                            language: 'en'
                         }
                     },
                     {
@@ -2379,6 +3524,17 @@ declare global {
                     },
                     {
                         table: 'sys_choice'
+                        id: 'bbe2d8d72cd14cb3b56559f08432765d'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_status'
+                            value: 'backfilled_pending_inspection'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
                         id: 'bc0a9a48423a41fd8e7a60bba88839f6'
                         key: {
                             name: 'x_2226902_nasaq_entity'
@@ -2394,6 +3550,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'permit_validity_days'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'beb9ae8baea145939027254d4c860ac5'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
                         }
                     },
                     {
@@ -2415,6 +3579,58 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_entity'
                             col_name_string: 'sys_class_name'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'bff3997fa0c148c7b35a42c3b04e6d40'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'is_emergency'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'c0e2e6b4c3a59790eb78961d050131f8'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'c0e2e6b4c3a59790eb78961d050131ff'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '8'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'c101c65bcadf42b2b50a4555146b14b1'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'work_description'
+                            language: 'en'
                         }
                     },
                     {
@@ -2465,6 +3681,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'c4e2e6b4c3a59790eb78961d050131fd'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '6'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'c5ebf5ab68434b8fa18fd0a810e59977'
                         key: {
@@ -2505,11 +3738,45 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: 'c844d64624504d95a36129fa5374ea7f'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'actual_end_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: 'c8c25d79ba35418eb5d03f91996b482e'
                         key: {
                             name: 'x_2226902_nasaq_street'
                             element: 'width_m'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'c8e2e6b4c3a59790eb78961d050131fb'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'c8eb7e3aa2a64e1a8985f39ef59d16fd'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'from_landmark'
                         }
                     },
                     {
@@ -2522,12 +3789,88 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'c9eb9ecfe7464905ab5ada1488d2fd8d'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'district'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'cb219b448f13430ca9c8ace00490e6ed'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'plan_image'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'cc5ab21d571a4c82a7d8ec8cf100f163'
                         key: {
                             name: 'x_2226902_nasaq_street'
                             element: 'public_highway'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'cc659805682b4203a764293a2b825d59'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'permit_expiry_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'cce22ab4c3a59790eb78961d05013100'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'description'
+                            position: '10'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'cce2e6b4c3a59790eb78961d050131f9'
+                        key: {
+                            sys_ui_section: {
+                                id: 'd8d0453cc3a95790eb78961d050131de'
+                                key: {
+                                    name: 'x_2226902_nasaq_excavation_request'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'cmdb_ci'
+                            position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'cd4718d234fe4caabb5737e87450ea6d'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'excavation_request'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'cdae9d9e9677498b85c9749efd936adf'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'backfill_date'
                         }
                     },
                     {
@@ -2554,6 +3897,25 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: 'ce20aafcc3659790eb78961d05013196'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'state'
+                            value: '30'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'd02e78e7502e4184801029e13a431de2'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'estimated_start_date'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'd0474bf7c359df50eb78961d050131fb'
                         key: {
@@ -2576,6 +3938,15 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_district'
                             element: 'governorate'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd1289bd5ae8e4044b99c4ac51f7d5436'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'NULL'
                             language: 'en'
                         }
                     },
@@ -2614,6 +3985,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'd474e933264e4f0dbd3c7ccb6e3c1d6a'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: 'd4b1add18c3e4fd1a8b1819dbc23bb05'
                         deleted: true
@@ -2634,6 +4013,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'd5d43471e4b54b1dac99ee2849a267e0'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'resolution_notes'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: 'd6491c27c3d91f50eb78961d05013135'
                         deleted: true
@@ -2645,6 +4032,31 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd6783470f27f423d8c142a917e94bed2'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'approver'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: 'd6dfce7cc3e19790eb78961d05013151'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'd7691dd99ded4087bad557703caaeee7'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'reporting_entity'
                         }
                     },
                     {
@@ -2674,6 +4086,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'd87ec7c2010a432bb3c6f7a0852e1e4c'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'work_description'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'd894089d43734f9fa1511d7af28ec7ce'
                         deleted: true
                         key: {
@@ -2687,6 +4107,21 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_street'
                             element: 'surface_state'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: 'd8d0453cc3a95790eb78961d050131de'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            caption: 'NULL'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
                         }
                     },
                     {
@@ -2719,6 +4154,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'entity_code'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'da40cc2cb0754621b03204473650bbb6'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'cancellation_reason'
                         }
                     },
                     {
@@ -2772,6 +4215,26 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: 'dd18a16fe150441cb85e20c36d9be47a'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'work_days'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'ddd9594637574e578a57d82972111594'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                            value: 'schedule_overlap_dispute'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: 'de6795aaf28c42b7a8d17bb7f9c196ea'
                         key: {
@@ -2804,10 +4267,52 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'dfb14e1ed8e04932b3e7af4e60aa5805'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'to_landmark'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'e022d0f2ff1a4032b14bd1e91394a0f3'
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'entity'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e2932238c3a59790eb78961d05013191'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e2932238c3a59790eb78961d05013198'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'parent'
+                            position: '8'
                         }
                     },
                     {
@@ -2817,6 +4322,49 @@ declare global {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'NULL'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'e2bb86b076404297b794737a11eea723'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'extension_reason'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e6932238c3a59790eb78961d05013196'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'priority'
+                            position: '6'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e6932238c3a59790eb78961d0501319d'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'work_notes'
+                            position: '14'
                         }
                     },
                     {
@@ -2848,11 +4396,82 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: 'e9ee127cc3659790eb78961d05013134'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'state'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: 'ea6619b3c39d9f50eb78961d05013123'
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ea932238c3a59790eb78961d05013194'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'active'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ea932238c3a59790eb78961d0501319b'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'short_description'
+                            position: '12'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'ea967baeeeac4749a0f3d2587057de4b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'estimated_end_date'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: 'eb70e630c3a59790eb78961d05013176'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'short_description'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'eb7c0e34c3e19790eb78961d05013135'
+                        key: {
+                            sys_security_acl: '9f7cca34c3e19790eb78961d05013130'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -2862,6 +4481,59 @@ declare global {
                             name: 'x_2226902_nasaq_entity'
                             element: 'entity_category'
                             value: 'petroleum'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: 'edcdd2b8c3659790eb78961d050131c4'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ee932238c3a59790eb78961d05013192'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'cmdb_ci'
+                            position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ee932238c3a59790eb78961d05013199'
+                        key: {
+                            sys_ui_section: {
+                                id: '477c0e70c3e19790eb78961d050131c9'
+                                key: {
+                                    name: 'x_2226902_nasaq_request_approval'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'approval_round'
+                            position: '10'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'ef9609f4c3e95790eb78961d0501312b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '40'
                             language: 'en'
                             dependent_value: 'NULL'
                         }
@@ -2975,6 +4647,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'f61b5475b2784d05b0d98acdd70dca82'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
+                            element: 'dispute_category'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'f65a4704e44d45ba895d878942de89e4'
                         deleted: true
@@ -2993,6 +4673,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: 'fa7ffb821d5e40b09b2733757656d622'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                            element: 'status'
+                            value: 'approved'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'fad9673f9f9e471cae5085427a035602'
                         key: {
@@ -3006,6 +4697,19 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_street'
                             element: 'width_m'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'fcbcdef4c3659790eb78961d05013131'
+                        key: {
+                            sys_security_acl: 'fcbc9ef4c3659790eb78961d050131cd'
+                            sys_user_role: {
+                                id: '10fdb622c39d9750eb78961d05013190'
+                                key: {
+                                    name: 'x_2226902_nasaq.admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -3029,6 +4733,28 @@ declare global {
                         id: 'fdd455ffc35d9f50eb78961d050131a5'
                         key: {
                             name: 'x_2226902_nasaq_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'fdf645b0c3e95790eb78961d0501316b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'state'
+                            value: '80'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'fe0737cb1d6d47f181f669d890ad80db'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                            element: 'activity_type'
+                            value: 'renewal_replacement'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
