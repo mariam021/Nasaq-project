@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="DELETE" apply_defaults="true" element="governorate" table="x_2226902_nasaq_nsq_district">
+    <sys_id>a344e2facd3e48c387e8064312411af2</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_governorate</sys_update_name>
+    <active>true</active>
+    <array>false</array>
+    <attributes/>
+    <audit>false</audit>
+    <calculation/>
+    <choice>3</choice>
+    <choice_field/>
+    <choice_table/>
+    <column_label>governorate</column_label>
+    <create_roles/>
+    <default_value/>
+    <delete_roles/>
+    <dependent/>
+    <dependent_on_field/>
+    <display>false</display>
+    <dynamic_creation/>
+    <dynamic_creation_script/>
+    <dynamic_default_value/>
+    <dynamic_ref_qual/>
+    <element>governorate</element>
+    <element_reference>false</element_reference>
+    <formula/>
+    <function_definition/>
+    <function_field>false</function_field>
+    <internal_type>choice</internal_type>
+    <mandatory>true</mandatory>
+    <max_length>40</max_length>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <primary>false</primary>
+    <read_only>false</read_only>
+    <read_only_option/>
+    <read_roles/>
+    <reference/>
+    <reference_cascade_rule/>
+    <reference_floats>false</reference_floats>
+    <reference_key/>
+    <reference_qual/>
+    <reference_qual_condition/>
+    <spell_check>false</spell_check>
+    <table_reference>false</table_reference>
+    <text_index>false</text_index>
+    <unique>false</unique>
+    <use_dependent_field>false</use_dependent_field>
+    <use_dynamic_default>false</use_dynamic_default>
+    <use_reference_qualifier>simple</use_reference_qualifier>
+    <virtual/>
+    <virtual_type>script</virtual_type>
+    <widget/>
+    <write_roles/>
+    <xml_view>false</xml_view>
+  </sys_dictionary>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_dictionary_x_2226902_nasaq_nsq_district_governorate</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" apply_defaults="true" element="governorate" table="x_2226902_nasaq_nsq_district">
+    <sys_id>a344e2facd3e48c387e8064312411af2</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_governorate</sys_update_name>
+    <active>true</active>
+    <array>false</array>
+    <attributes/>
+    <audit>false</audit>
+    <calculation/>
+    <choice>3</choice>
+    <choice_field/>
+    <choice_table/>
+    <column_label>governorate</column_label>
+    <create_roles/>
+    <default_value/>
+    <delete_roles/>
+    <dependent/>
+    <dependent_on_field/>
+    <display>false</display>
+    <dynamic_creation/>
+    <dynamic_creation_script/>
+    <dynamic_default_value/>
+    <dynamic_ref_qual/>
+    <element>governorate</element>
+    <element_reference>false</element_reference>
+    <formula/>
+    <function_definition/>
+    <function_field>false</function_field>
+    <internal_type>choice</internal_type>
+    <mandatory>true</mandatory>
+    <max_length>40</max_length>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <primary>false</primary>
+    <read_only>false</read_only>
+    <read_only_option/>
+    <read_roles/>
+    <reference/>
+    <reference_cascade_rule/>
+    <reference_floats>false</reference_floats>
+    <reference_key/>
+    <reference_qual/>
+    <reference_qual_condition/>
+    <spell_check>false</spell_check>
+    <table_reference>false</table_reference>
+    <text_index>false</text_index>
+    <unique>false</unique>
+    <use_dependent_field>false</use_dependent_field>
+    <use_dynamic_default>false</use_dynamic_default>
+    <use_reference_qualifier>simple</use_reference_qualifier>
+    <virtual/>
+    <virtual_type>script</virtual_type>
+    <widget/>
+    <write_roles/>
+    <xml_view>false</xml_view>
+  </sys_dictionary>
+</record_update>]]></payload>
+        <payload_hash>1764601102</payload_hash>
+        <record_name>nsq_district.governorate</record_name>
+        <reverted_from/>
+        <source>ad1a05abc3115f50eb78961d05013142</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 15:04:22</sys_created_on>
+        <sys_id>fd1a45abc3115f50eb78961d05013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b80804a60000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 15:04:22</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>391a45abf5115f503f822a976ce33d25</update_guid>
+        <update_guid_history>391a45abf5115f503f822a976ce33d25:0,e81849a7a6115f509766543a9be4ae78:5841513,ec1849a759115f50bbb25c43f2e87260:-1000049047,a81849a741115f50dc95b449fc4a093d:-530942539,8a2d3e2eeb5d9750ad1da077707facc6:1933610369,9b20059eda91175095ba68c0bac1db32:0,84d2a33d341d53505b63cad3a5212d7e:-1420187723,076f57b5ff1d5350e88809bf5a1f5f97:-1202620420,076f57b5531d5350df929f6900772d66:1972475964,0b6f57b5651d53506cc86bc1e7b9aa57:-1956971775</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>74d3abc5af5e408c846c59f69b6817e9</sys_id>
+        <sys_metadata>a01849a7c3115f50eb78961d0501311d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>governorate</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">0ea74967c3115f50eb78961d050131e1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_governorate</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_2226902_nasaq_nsq_district_governorate">fd1a45abc3115f50eb78961d05013125</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

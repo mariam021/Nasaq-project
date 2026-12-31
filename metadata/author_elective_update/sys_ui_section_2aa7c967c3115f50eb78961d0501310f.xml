@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section action="DELETE" caption="" section_id="2aa7c967c3115f50eb78961d0501310f" sys_domain="global" table="x_2226902_nasaq_nsq_district" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE" apply_defaults="true">
+      <element>number</element>
+      <position>0</position>
+      <sys_id>93898d67c3115f50eb78961d05013189</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_2226902_nasaq_nsq_district" sys_domain="global" view="Default view">2aa7c967c3115f50eb78961d0501310f</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE" apply_defaults="true">
+      <element>has_idsc</element>
+      <position>1</position>
+      <sys_id>1f898d67c3115f50eb78961d0501318a</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_2226902_nasaq_nsq_district" sys_domain="global" view="Default view">2aa7c967c3115f50eb78961d0501310f</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE" apply_defaults="true">
+      <element>governorate</element>
+      <position>2</position>
+      <sys_id>9b898d67c3115f50eb78961d0501318b</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_2226902_nasaq_nsq_district" sys_domain="global" view="Default view">2aa7c967c3115f50eb78961d0501310f</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="DELETE" apply_defaults="true">
+      <caption/>
+      <header>false</header>
+      <name>x_2226902_nasaq_nsq_district</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>2aa7c967c3115f50eb78961d0501310f</sys_id>
+      <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+      <sys_user/>
+      <title>true</title>
+      <view_name/>
+      <view display_value="Default view" name="NULL">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_ui_section_2aa7c967c3115f50eb78961d0501310f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="" section_id="2aa7c967c3115f50eb78961d0501310f" sys_domain="global" table="x_2226902_nasaq_nsq_district" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE" apply_defaults="true">
+      <element>number</element>
+      <position>0</position>
+      <sys_id>93898d67c3115f50eb78961d05013189</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_2226902_nasaq_nsq_district" sys_domain="global" view="Default view">2aa7c967c3115f50eb78961d0501310f</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE" apply_defaults="true">
+      <element>has_idsc</element>
+      <position>1</position>
+      <sys_id>1f898d67c3115f50eb78961d0501318a</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_2226902_nasaq_nsq_district" sys_domain="global" view="Default view">2aa7c967c3115f50eb78961d0501310f</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE" apply_defaults="true">
+      <element>governorate</element>
+      <position>2</position>
+      <sys_id>9b898d67c3115f50eb78961d0501318b</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_2226902_nasaq_nsq_district" sys_domain="global" view="Default view">2aa7c967c3115f50eb78961d0501310f</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE" apply_defaults="true">
+      <caption/>
+      <header>false</header>
+      <name>x_2226902_nasaq_nsq_district</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>2aa7c967c3115f50eb78961d0501310f</sys_id>
+      <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+      <sys_user/>
+      <title>true</title>
+      <view_name/>
+      <view display_value="Default view" name="NULL">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>]]></payload>
+        <payload_hash>-2067519781</payload_hash>
+        <record_name>nsq_district</record_name>
+        <reverted_from/>
+        <source>ad1a05abc3115f50eb78961d05013142</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 15:04:26</sys_created_on>
+        <sys_id>2e1ac5abc3115f50eb78961d0501310a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b80810ff0000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 15:04:26</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>661ac5abeb115f505375c0001bb2180a</update_guid>
+        <update_guid_history>661ac5abeb115f505375c0001bb2180a:0,df89456ba4115f50f1a89f46445fe74f:-374574173</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>aca74f4557614f9089f96d70044b1040</sys_id>
+        <sys_metadata>2aa7c967c3115f50eb78961d0501310f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_district</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">0ea74967c3115f50eb78961d050131e1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_ui_section_2aa7c967c3115f50eb78961d0501310f</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_2aa7c967c3115f50eb78961d0501310f">2e1ac5abc3115f50eb78961d0501310a</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

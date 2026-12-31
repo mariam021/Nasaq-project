@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="DELETE" apply_defaults="true" element="" table="x_2226902_nasaq_nsq_entity">
+    <sys_id>339486599fea448d8d592f389f0c201a</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_entity_null</sys_update_name>
+    <active>true</active>
+    <attributes>enforce_dot_walk_cross_scope_access=true</attributes>
+    <audit>false</audit>
+    <create_roles/>
+    <delete_roles/>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_2226902_nasaq_nsq_entity</name>
+    <read_only>false</read_only>
+    <read_roles/>
+    <sizeclass/>
+    <text_index>false</text_index>
+    <write_roles/>
+  </sys_dictionary>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_dictionary_x_2226902_nasaq_nsq_entity_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" apply_defaults="true" element="" table="x_2226902_nasaq_nsq_entity">
+    <sys_id>339486599fea448d8d592f389f0c201a</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_entity_null</sys_update_name>
+    <active>true</active>
+    <attributes>enforce_dot_walk_cross_scope_access=true</attributes>
+    <audit>false</audit>
+    <create_roles/>
+    <delete_roles/>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_2226902_nasaq_nsq_entity</name>
+    <read_only>false</read_only>
+    <read_roles/>
+    <sizeclass/>
+    <text_index>false</text_index>
+    <write_roles/>
+  </sys_dictionary>
+</record_update>]]></payload>
+        <payload_hash>-1448033776</payload_hash>
+        <record_name>Nsq Entity</record_name>
+        <reverted_from/>
+        <source>97f1e067c31d1f50eb78961d0501316d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 12:09:12</sys_created_on>
+        <sys_id>f3f12467c31d1f50eb78961d05013186</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b767a4b60000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 12:09:12</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>3ff124676f1d1f502ad7e0cea5ba2585</update_guid>
+        <update_guid_history>3ff124676f1d1f502ad7e0cea5ba2585:0,e449982750d91f5067030b6f797beb93:-1127390677,632d326ec75d97505cc26ead60a4a4fb:-559434429,f720459e7891175097e798479a0d864d:0,d71e6e3140d5535096d35d92f2ddc3b7:1741547383</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:20:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>2d5c817c6c6448ae89882c649c14b941</sys_id>
+        <sys_metadata>e8499827c3d91f50eb78961d05013169</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_entity</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">5c499827c3d91f50eb78961d05013165</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_entity_NULL</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_2226902_nasaq_nsq_entity_null">f3f12467c31d1f50eb78961d05013186</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:20:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

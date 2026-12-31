@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_index">
+    <sys_index action="DELETE">
+        <access_method>btree</access_method>
+        <col_name_string>name,district,locality</col_name_string>
+        <index_col_name>59f8cbf7c399df50eb78961d050131e2,5c29033bc399df50eb78961d050131ca,cc3a4f7bc399df50eb78961d050131d9</index_col_name>
+        <logical_table_name>x_2226902_nasaq_street</logical_table_name>
+        <sys_class_name>sys_index</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-12-28 19:41:39</sys_created_on>
+        <sys_id>51231bbbc3d9df50eb78961d050131bf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_street</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_update_name>sys_index_x_2226902_nasaq_street_name_district_locality</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-28 19:41:39</sys_updated_on>
+        <table display_value="Street" name="x_2226902_nasaq_street">2b374b37c399df50eb78961d05013165</table>
+        <unique_index>true</unique_index>
+    </sys_index>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_index_x_2226902_nasaq_street_name_district_locality</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_index"><sys_index action="INSERT_OR_UPDATE"><access_method>btree</access_method><col_name_string>name,district,locality</col_name_string><index_col_name>59f8cbf7c399df50eb78961d050131e2,5c29033bc399df50eb78961d050131ca,cc3a4f7bc399df50eb78961d050131d9</index_col_name><logical_table_name>x_2226902_nasaq_street</logical_table_name><sys_class_name>sys_index</sys_class_name><sys_created_by>system</sys_created_by><sys_created_on>2026-12-28 19:41:39</sys_created_on><sys_id>51231bbbc3d9df50eb78961d050131bf</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2226902_nasaq_street</sys_name><sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package><sys_policy/><sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope><sys_update_name>sys_index_x_2226902_nasaq_street_name_district_locality</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2026-12-28 19:41:39</sys_updated_on><table display_value="Street" name="x_2226902_nasaq_street">2b374b37c399df50eb78961d05013165</table><unique_index>true</unique_index></sys_index></record_update>]]></payload>
+        <payload_hash>-728595385</payload_hash>
+        <record_name>Street: Name, District, Locality / Area</record_name>
+        <reverted_from/>
+        <source>6d3187a6c39d9750eb78961d050131ca</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-12-28 19:41:39</sys_created_on>
+        <sys_id>51231bbbc3d9df50eb78961d050131c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2be2c3ba90000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-28 19:41:39</sys_updated_on>
+        <type>Indexes</type>
+        <update_guid>95231bbbd8d9df50cc61e564448409c4</update_guid>
+        <update_guid_history>95231bbbd8d9df50cc61e564448409c4:-728595385</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-12-28 19:52:21</sys_created_on>
+        <sys_db_object display_value="" name="sys_index">sys_index</sys_db_object>
+        <sys_id>5185abdddd1141609a6f7c952e40cda1</sys_id>
+        <sys_metadata>51231bbbc3d9df50eb78961d050131bf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_street</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_index_x_2226902_nasaq_street_name_district_locality</sys_update_name>
+        <sys_update_version display_value="sys_index_x_2226902_nasaq_street_name_district_locality">51231bbbc3d9df50eb78961d050131c6</sys_update_version>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-28 19:52:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

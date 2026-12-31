@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="DELETE" apply_defaults="true" element="number" table="x_2226902_nasaq_nsq_district">
+    <sys_id>a86f6359aec3473fb7d07fa6faff2da8</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_number</sys_update_name>
+    <active>true</active>
+    <array>false</array>
+    <attributes>edge_encryption_enabled=true</attributes>
+    <audit>false</audit>
+    <calculation/>
+    <choice/>
+    <choice_field/>
+    <choice_table/>
+    <column_label>Number</column_label>
+    <create_roles/>
+    <default_value>javascript:global.getNextObjNumberPadded();</default_value>
+    <delete_roles/>
+    <dependent/>
+    <dependent_on_field/>
+    <display>false</display>
+    <dynamic_creation/>
+    <dynamic_creation_script/>
+    <dynamic_default_value/>
+    <dynamic_ref_qual/>
+    <element>number</element>
+    <element_reference>false</element_reference>
+    <formula/>
+    <function_definition/>
+    <function_field>false</function_field>
+    <internal_type>string</internal_type>
+    <mandatory>false</mandatory>
+    <max_length>40</max_length>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <primary>false</primary>
+    <read_only>false</read_only>
+    <read_only_option/>
+    <read_roles/>
+    <reference/>
+    <reference_cascade_rule/>
+    <reference_floats>false</reference_floats>
+    <reference_key/>
+    <reference_qual/>
+    <reference_qual_condition/>
+    <spell_check>false</spell_check>
+    <table_reference>false</table_reference>
+    <text_index>false</text_index>
+    <unique>false</unique>
+    <use_dependent_field>false</use_dependent_field>
+    <use_dynamic_default>false</use_dynamic_default>
+    <use_reference_qualifier>simple</use_reference_qualifier>
+    <virtual/>
+    <virtual_type>script</virtual_type>
+    <widget/>
+    <write_roles/>
+    <xml_view>false</xml_view>
+  </sys_dictionary>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_dictionary_x_2226902_nasaq_nsq_district_number</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" apply_defaults="true" element="number" table="x_2226902_nasaq_nsq_district">
+    <sys_id>a86f6359aec3473fb7d07fa6faff2da8</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_number</sys_update_name>
+    <active>true</active>
+    <array>false</array>
+    <attributes>edge_encryption_enabled=true</attributes>
+    <audit>false</audit>
+    <calculation/>
+    <choice/>
+    <choice_field/>
+    <choice_table/>
+    <column_label>Number</column_label>
+    <create_roles/>
+    <default_value>javascript:global.getNextObjNumberPadded();</default_value>
+    <delete_roles/>
+    <dependent/>
+    <dependent_on_field/>
+    <display>false</display>
+    <dynamic_creation/>
+    <dynamic_creation_script/>
+    <dynamic_default_value/>
+    <dynamic_ref_qual/>
+    <element>number</element>
+    <element_reference>false</element_reference>
+    <formula/>
+    <function_definition/>
+    <function_field>false</function_field>
+    <internal_type>string</internal_type>
+    <mandatory>false</mandatory>
+    <max_length>40</max_length>
+    <name>x_2226902_nasaq_nsq_district</name>
+    <primary>false</primary>
+    <read_only>false</read_only>
+    <read_only_option/>
+    <read_roles/>
+    <reference/>
+    <reference_cascade_rule/>
+    <reference_floats>false</reference_floats>
+    <reference_key/>
+    <reference_qual/>
+    <reference_qual_condition/>
+    <spell_check>false</spell_check>
+    <table_reference>false</table_reference>
+    <text_index>false</text_index>
+    <unique>false</unique>
+    <use_dependent_field>false</use_dependent_field>
+    <use_dynamic_default>false</use_dynamic_default>
+    <use_reference_qualifier>simple</use_reference_qualifier>
+    <virtual/>
+    <virtual_type>script</virtual_type>
+    <widget/>
+    <write_roles/>
+    <xml_view>false</xml_view>
+  </sys_dictionary>
+</record_update>]]></payload>
+        <payload_hash>1102540155</payload_hash>
+        <record_name>nsq_district.Number</record_name>
+        <reverted_from/>
+        <source>ad1a05abc3115f50eb78961d05013142</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 15:04:23</sys_created_on>
+        <sys_id>311a45abc3115f50eb78961d05013152</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b80806220000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 15:04:23</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>791a45ab38115f50fc20fc929d568351</update_guid>
+        <update_guid_history>791a45ab38115f50fc20fc929d568351:0,92a7896733115f509ee9b4d076b84ac7:2100178696,862d3e2e0f5d97507d6285e5e234e282:-602973930,2b20059e54911750fb39b5170d129d52:0,818463fd701d5350bcb94d946dbfb828:-764251698</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>9a8e804751a64d9cabd37243821f9e10</sys_id>
+        <sys_metadata>56a78967c3115f50eb78961d0501315c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Number</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">0ea74967c3115f50eb78961d050131e1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_2226902_nasaq_nsq_district_number</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_2226902_nasaq_nsq_district_number">311a45abc3115f50eb78961d05013152</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

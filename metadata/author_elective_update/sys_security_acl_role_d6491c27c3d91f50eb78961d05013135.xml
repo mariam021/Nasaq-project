@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="DELETE" apply_defaults="true">
+    <sys_id>d6491c27c3d91f50eb78961d05013135</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_security_acl_role_d6491c27c3d91f50eb78961d05013135</sys_update_name>
+    <sys_name>x_2226902_nasaq_nsq_entity.x_2226902_nasaq.admin</sys_name>
+    <sys_security_acl>8e491c27c3d91f50eb78961d0501312b</sys_security_acl>
+    <sys_user_role name="x_2226902_nasaq.admin">10fdb622c39d9750eb78961d05013190</sys_user_role>
+  </sys_security_acl_role>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nasaq">54fdb622c39d9750eb78961d05013145</application>
+        <file_path/>
+        <instance_id>07bd5926db2afd1005ef17291396196e</instance_id>
+        <instance_name>dev217404</instance_name>
+        <name>sys_security_acl_role_d6491c27c3d91f50eb78961d05013135</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>d6491c27c3d91f50eb78961d05013135</sys_id>
+    <sys_scope display_value="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+    <sys_update_name>sys_security_acl_role_d6491c27c3d91f50eb78961d05013135</sys_update_name>
+    <sys_name>x_2226902_nasaq_nsq_entity.x_2226902_nasaq.admin</sys_name>
+    <sys_security_acl>8e491c27c3d91f50eb78961d0501312b</sys_security_acl>
+    <sys_user_role name="x_2226902_nasaq.admin">10fdb622c39d9750eb78961d05013190</sys_user_role>
+  </sys_security_acl_role>
+</record_update>]]></payload>
+        <payload_hash>-693677058</payload_hash>
+        <record_name>x_2226902_nasaq_nsq_entity.x_2226902_nasaq.admin</record_name>
+        <reverted_from/>
+        <source>97f1e067c31d1f50eb78961d0501316d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-27 12:09:13</sys_created_on>
+        <sys_id>8c026467c31d1f50eb78961d05013159</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b767a9d70000001</sys_recorded_at>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-27 12:09:13</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>c40264675c1d1f50894dcc97a2a26859</update_guid>
+        <update_guid_history>c40264675c1d1f50894dcc97a2a26859:0,d6491c2752d91f50bc4313b007875f6f:1024004263</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_2226902_nasaq_nsq_entity.x_2226902_nasaq.admin">dfa295fbc35d9f50eb78961d0501316d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>mariam.mohamed</sys_created_by>
+        <sys_created_on>2026-12-28 10:20:22</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>4a9cc1abb1904840a70ab0383cc29000</sys_id>
+        <sys_metadata>d6491c27c3d91f50eb78961d05013135</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2226902_nasaq_nsq_entity.x_2226902_nasaq.admin</sys_name>
+        <sys_package display_value="Nasaq" source="x_2226902_nasaq">54fdb622c39d9750eb78961d05013145</sys_package>
+        <sys_parent display_value="">8e491c27c3d91f50eb78961d0501312b</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Nasaq">54fdb622c39d9750eb78961d05013145</sys_scope>
+        <sys_scope_delete display_value="">1dce7015315446ecaf6c944b23a33190</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_d6491c27c3d91f50eb78961d05013135</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_d6491c27c3d91f50eb78961d05013135">8c026467c31d1f50eb78961d05013159</sys_update_version>
+        <sys_updated_by>mariam.mohamed</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:20:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
