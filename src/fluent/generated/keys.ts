@@ -29,6 +29,10 @@ declare global {
                         table: 'sys_properties'
                         id: '21b19bf6c31d5790e0133bec0501311b'
                     }
+                    '2b7c0e34c3e19790eb78961d0501314d': {
+                        table: 'sys_security_acl'
+                        id: '2b7c0e34c3e19790eb78961d0501314d'
+                    }
                     '2e02d33ac31d5790e0133bec0501319a': {
                         table: 'sys_properties'
                         id: '2e02d33ac31d5790e0133bec0501319a'
@@ -42,6 +46,10 @@ declare global {
                         id: '3149d827c3d91f50eb78961d05013197'
                         deleted: true
                     }
+                    '34d0853cc3a95790eb78961d050131a3': {
+                        table: 'sys_security_acl'
+                        id: '34d0853cc3a95790eb78961d050131a3'
+                    }
                     '354dabf7c39ddf50eb78961d050131de': {
                         table: 'sys_app_module'
                         id: '354dabf7c39ddf50eb78961d050131de'
@@ -49,6 +57,10 @@ declare global {
                     '3e22d73ac31d5790e0133bec050131b2': {
                         table: 'sys_properties'
                         id: '3e22d73ac31d5790e0133bec050131b2'
+                    }
+                    '4298027cc3a19790eb78961d05013109': {
+                        table: 'sys_app_module'
+                        id: '4298027cc3a19790eb78961d05013109'
                     }
                     '4bdd6b3bc39ddf50eb78961d0501317d': {
                         table: 'sys_app_module'
@@ -84,6 +96,14 @@ declare global {
                         table: 'sys_properties'
                         id: '737117f6c31d5790e0133bec050131a2'
                     }
+                    '74bcdef4c3659790eb78961d0501313d': {
+                        table: 'sys_security_acl'
+                        id: '74bcdef4c3659790eb78961d0501313d'
+                    }
+                    '767cca34c3e19790eb78961d05013158': {
+                        table: 'sys_wizard_answer'
+                        id: '767cca34c3e19790eb78961d05013158'
+                    }
                     '7d49d827c3d91f50eb78961d050131c0': {
                         table: 'sys_security_acl'
                         id: '7d49d827c3d91f50eb78961d050131c0'
@@ -92,6 +112,10 @@ declare global {
                     '7ed495ffc35d9f50eb78961d0501316f': {
                         table: 'sys_security_acl'
                         id: '7ed495ffc35d9f50eb78961d0501316f'
+                    }
+                    '80d0853cc3a95790eb78961d05013115': {
+                        table: 'sys_wizard_answer'
+                        id: '80d0853cc3a95790eb78961d05013115'
                     }
                     '81515336c31d5790e0133bec05013143': {
                         table: 'sys_properties'
@@ -115,6 +139,10 @@ declare global {
                         id: '8e491c27c3d91f50eb78961d0501312b'
                         deleted: true
                     }
+                    '9f7cca34c3e19790eb78961d05013130': {
+                        table: 'sys_security_acl'
+                        id: '9f7cca34c3e19790eb78961d05013130'
+                    }
                     a72999f7c39d9f50eb78961d05013178: {
                         table: 'sys_security_acl'
                         id: 'a72999f7c39d9f50eb78961d05013178'
@@ -127,13 +155,29 @@ declare global {
                         table: 'sys_app_module'
                         id: 'b4c57bf7c3dddf50eb78961d05013103'
                     }
+                    bcba9234c3659790eb78961d05013184: {
+                        table: 'sys_script'
+                        id: 'bcba9234c3659790eb78961d05013184'
+                    }
+                    be812234c3a59790eb78961d05013147: {
+                        table: 'sys_app_module'
+                        id: 'be812234c3a59790eb78961d05013147'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '7d56a50d536d4efaaae917ffc7074bb7'
                     }
+                    c0bc9ef4c3659790eb78961d0501317c: {
+                        table: 'sys_wizard_answer'
+                        id: 'c0bc9ef4c3659790eb78961d0501317c'
+                    }
                     c231f7bfc39ddf50eb78961d05013149: {
                         table: 'sys_security_acl'
                         id: 'c231f7bfc39ddf50eb78961d05013149'
+                    }
+                    c99b9e74c3659790eb78961d05013171: {
+                        table: 'sys_app_module'
+                        id: 'c99b9e74c3659790eb78961d05013171'
                     }
                     cba7c967c3115f50eb78961d0501319a: {
                         table: 'sys_security_acl'
@@ -161,6 +205,10 @@ declare global {
                         table: 'sys_security_acl'
                         id: 'f8478b37c399df50eb78961d050131bf'
                     }
+                    fcbc9ef4c3659790eb78961d050131cd: {
+                        table: 'sys_security_acl'
+                        id: 'fcbc9ef4c3659790eb78961d050131cd'
+                    }
                     fe72ff40c3e95390eb78961d050131e3: {
                         table: 'sys_ui_related_list_entry'
                         id: 'fe72ff40c3e95390eb78961d050131e3'
@@ -171,6 +219,14 @@ declare global {
                     }
                 }
                 composite: [
+                    {
+                        table: 'sys_index'
+                        id: '0058f14e44954f59928b1867ebe42c0c'
+                        key: {
+                            logical_table_name: 'x_2226902_nasaq_idsc_entity'
+                            col_name_string: 'district'
+                        }
+                    },
                     {
                         table: 'sys_documentation'
                         id: '012347934e024353bd8c3867eddb1451'
@@ -186,6 +242,15 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_request_approval'
                             element: 'request'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '020f4ab5683f460a9d6b782f60eee4bc'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_lv_entity'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -219,6 +284,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_db_object'
+                        id: '039d7b7126c74f0d878829d2eecb4cad'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_distribution_entity'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '03af5ebcc3659790eb78961d050131dd'
                         key: {
@@ -243,6 +315,40 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '047cb5b8ff7f4dc0aa327bbef6c56df6'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'active'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '05c81c35e1c44029a945c780183c3135'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'pressure_tier'
+                            value: 'high'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '0605ca0fd3154c4eacb7631b59780694'
                         key: {
@@ -257,6 +363,13 @@ declare global {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'active'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '061465f88c1b475da931ffdc814d3aca'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_mv_entity'
                         }
                     },
                     {
@@ -335,6 +448,22 @@ declare global {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'to_landmark'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '0c03d7a71fbe4f92b5111d0239af3a14'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
+                            element: 'district'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '0d63c6bf6180495db2f350ee94ef57fc'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_hv_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -458,7 +587,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '11edeb48c3a95390eb78961d05013183'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -480,6 +609,37 @@ declare global {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'breached'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '121752dfe180425ab912f326fb4d79f4'
+                        key: {
+                            name: 'x_2226902_nasaq_water_sewerage_entity'
+                            element: 'auto_register_presence'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '129982a91907460c81b7ef3d9e888ec2'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'district'
                         }
                     },
                     {
@@ -526,6 +686,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '143c044ab02f44799dcce620b5f6018a'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'auto_register_presence'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '14900efbbaae4b82a4c4c3cf79ca57f6'
                         key: {
@@ -541,6 +724,14 @@ declare global {
                             name: 'x_2226902_nasaq_entity'
                             element: 'name'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '14dbb7f8c8c9433fb636c0bdb72da728'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'pressure_tier'
                         }
                     },
                     {
@@ -575,6 +766,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '158cf785e24f479b9fb10621a2acf682'
+                        key: {
+                            name: 'x_2226902_nasaq_water_sewerage_entity'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '15c1d0e5f78348cd95a52cd432abf77a'
                         key: {
@@ -588,7 +786,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '15edeb48c3a95390eb78961d05013188'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -676,7 +874,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '19edeb48c3a95390eb78961d05013186'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -700,6 +898,29 @@ declare global {
                             value: 'cobblestone_road'
                             language: 'en'
                             dependent_value: 'paved'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '1a7da7fc08b54eceb7603771c8855430'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'approver_only'
                         }
                     },
                     {
@@ -772,7 +993,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '1dedeb48c3a95390eb78961d05013184'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -824,6 +1045,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '1ed5b3ae38ec46dabe0383b8eb7e8612'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'auto_register_presence'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '1f898d67c3115f50eb78961d0501318a'
                         deleted: true
@@ -870,6 +1114,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '210f5fbce5ee4e218beb14a289e2b53b'
+                        key: {
+                            name: 'x_2226902_nasaq_excavation_request'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '2133b8db18b74ad2acfba2845fbf0d44'
                         key: {
@@ -884,6 +1135,29 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '2162ac0f66e74e3689bf4b257bb63cd8'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'number'
                         }
                     },
                     {
@@ -904,6 +1178,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '23a3525ddd1f49eeb6aca96a6daa7e91'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_distribution_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '23c64df4c3e95790eb78961d050131e2'
                         key: {
@@ -912,6 +1194,15 @@ declare global {
                             value: '60'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '23dc0b8bd95045f7a86eb5a856ec3b18'
+                        key: {
+                            name: 'x_2226902_nasaq_water_sewerage_entity'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -941,6 +1232,21 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_db_object'
+                        id: '277cbb01c3ab429d9c18f613e207597a'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_lv_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '29657f5ba4ae46739f936e01a7a0b5f9'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '29b8ccde4788456298fe77762350e432'
                         key: {
@@ -952,7 +1258,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '29bdc30f11584aaa9940fd16d4c9899f'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -1005,6 +1311,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '2b0f6c32719e43179c3bdf1a223b7cd0'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_mv_entity'
+                            element: 'approver_only'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '2b2999f7c39d9f50eb78961d050131a7'
                         key: {
@@ -1042,6 +1356,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '2c92504c79dd4362a19ab064da50be34'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'default_depth_order'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '2ce64138c3e95790eb78961d050131d9'
                         key: {
@@ -1063,6 +1400,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '2e58987be0e84be9a3887c00f456ebd7'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
+                        }
+                    },
+                    {
                         table: 'sys_db_object'
                         id: '2e7cca34c3e19790eb78961d05013135'
                         key: {
@@ -1080,7 +1424,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '2f2020c9ac9842f091e1ca0b1d177edf'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -1111,6 +1455,14 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '2f833591becb491a83ebf3ba1084bedb'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_lv_entity'
+                            element: 'approver_only'
                         }
                     },
                     {
@@ -1178,6 +1530,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '32388bbcc3e9d3d0e0133bec050131c5'
+                        key: {
+                            sys_ui_section: '523e3a0cc3a59f90e0133bec0501312f'
+                            element: 'pressure_tier'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '327f3809e47b4115a68c678f413149d6'
                         deleted: true
@@ -1196,6 +1557,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '33fc230156aa405fa036295e15cd60e5'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
+                            element: 'district'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '345fd12393234156be4f51db0e04d08a'
                         key: {
@@ -1211,6 +1580,37 @@ declare global {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'district'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '3480659e3fce409ca9432fed7bf1d6c8'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'entity_code'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '34bfdb20c98f424688776ae992532907'
+                        key: {
+                            name: 'x_2226902_nasaq_petroleum_entity'
+                            element: 'approver_only'
                         }
                     },
                     {
@@ -1260,6 +1660,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '36b7ded5173c48218e5be2b920bfebe9'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'approver_only'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '38207d30c3219790eb78961d050131d5'
                         key: {
@@ -1279,6 +1702,21 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: '3885ee30c329d3d0e0133bec05013177'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            caption: 'NULL'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '394662eb367f4045905a1efe80b9d3f5'
                         deleted: true
@@ -1294,6 +1732,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'entity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '3b9f231c820a458c987a78d0cae8076a'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -1320,6 +1766,15 @@ declare global {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'handover_notes'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '3e388bbcc3e9d3d0e0133bec050131c6'
+                        key: {
+                            sys_ui_section: '523e3a0cc3a59f90e0133bec0501312f'
+                            element: 'approver_only'
+                            position: '2'
                         }
                     },
                     {
@@ -1369,6 +1824,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '403960396f24440cb987151242bc314c'
+                        key: {
+                            name: 'x_2226902_nasaq_petroleum_entity'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '40d8624d7ac246d6940aad5908f4219d'
                         key: {
                             name: 'x_2226902_nasaq_street'
@@ -1412,10 +1876,26 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: '411e999d8e354e2cb35958169c17b85f'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_lv_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: '42a97454a89640c1b7f085c902573205'
                         key: {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'activity_type'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '434747ffc99d4b89bb82ccc05be9c691'
+                        key: {
+                            name: 'x_2226902_nasaq_petroleum_entity'
+                            element: 'NULL'
                         }
                     },
                     {
@@ -1429,6 +1909,29 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '44144119418744d7b0120fed06c6895d'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'active'
                         }
                     },
                     {
@@ -1446,6 +1949,14 @@ declare global {
                             }
                             element: 'parent'
                             position: '7'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: '451080a8df0c4f7cb27da8d13063df3f'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'pressure_tier'
                         }
                     },
                     {
@@ -1556,6 +2067,21 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '490c12ed1ad5409ab76d93f249be1ef0'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
+                            element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '4978299a5e554c258240200fdfa41e97'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_distribution_entity'
+                        }
+                    },
+                    {
                         table: 'sys_ui_section'
                         id: '49edab48c3a95390eb78961d050131fa'
                         key: {
@@ -1568,6 +2094,45 @@ declare global {
                                 }
                             }
                             sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '4a9b916f6b44444181a02f3f1e7774d8'
+                        key: {
+                            name: 'x_2226902_nasaq_telecom_entity'
+                            element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '4ab54cf8d7a244c5a8b5b12c54d8fa88'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'default_depth_order'
+                        }
+                    },
+                    {
+                        table: 'sys_index'
+                        id: '4b1fe2df788e4a4cb8a409a9339184f7'
+                        key: {
+                            logical_table_name: 'x_2226902_nasaq_roads_entity'
+                            col_name_string: 'district'
                         }
                     },
                     {
@@ -1613,6 +2178,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '4d3158dd62ec4d3d802fa6ead7b82d26'
+                        key: {
+                            name: 'x_2226902_nasaq_telecom_entity'
+                            element: 'auto_register_presence'
+                        }
+                    },
+                    {
                         table: 'sys_ui_form'
                         id: '4dedab48c3a95390eb78961d050131fc'
                         key: {
@@ -1624,6 +2197,13 @@ declare global {
                                 }
                             }
                             sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '4ea75690b42b46ed9e287350c532f752'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
                         }
                     },
                     {
@@ -1658,6 +2238,61 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_request_approval'
                             element: 'rejection_reason'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '51f3bf233a1b494f858abd34d2c9c5b8'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '51f3e4f095d145099c7649920912e1e9'
+                        key: {
+                            name: 'x_2226902_nasaq_request_approval'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '523e3a0cc3a59f90e0133bec0501312f'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            caption: 'NULL'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '5287986a1f2a457bbed55f361da2ecca'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_hv_entity'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: '52b0e4c061964c999ee4387d36b875e0'
+                        key: {
+                            name: 'x_2226902_nasaq_district'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
                         }
                     },
                     {
@@ -1747,6 +2382,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '5821a45727944f4d8f541966ad163ad5'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_hv_entity'
+                            element: 'approver_only'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '583b59fbc39d9f50eb78961d05013169'
                         key: {
@@ -1776,6 +2419,14 @@ declare global {
                         id: '58fdb622c39d9750eb78961d0501319c'
                         key: {
                             name: 'x_2226902_nasaq.user'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '595c5b66bb1b4b6989b60885697ee72b'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
+                            element: 'NULL'
                         }
                     },
                     {
@@ -1842,6 +2493,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '5bc0d3e5fb194545a5409915cad6d35b'
+                        key: {
+                            name: 'x_2226902_nasaq_petroleum_entity'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '5bd19e271e5d4bb2a9d3812a67efe446'
                         key: {
@@ -1897,10 +2555,42 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '5e718aea1ed445009bcedd2f42453d47'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'covered_districts'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '5ef4ae81deb645c29db6df194c628729'
                         key: {
                             name: 'x_2226902_nasaq_district'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '5f01dfd5de884da6a943024ca0521a9d'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -1930,10 +2620,72 @@ declare global {
                     {
                         table: 'sys_choice_set'
                         id: '601849a7c3115f50eb78961d05013165'
-                        deleted: false
+                        deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_district'
                             element: 'governorate'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '602f15949c4845b497012629973b839b'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'governorate'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '607843fcc3e9d3d0e0133bec050131cc'
+                        key: {
+                            sys_ui_section: '3885ee30c329d3d0e0133bec05013177'
+                            element: 'entity_category'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '60968c8d1ff04cd8b8bd5f67fc573cd4'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '60ad9095b33848c880ccc3f8c158b322'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
                         }
                     },
                     {
@@ -2089,6 +2841,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '66b7610f72774f6dbb846ecfd0a0bf61'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_distribution_entity'
+                            element: 'auto_register_presence'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '6775cb235f604898b21bc9903f2de483'
                         key: {
@@ -2200,6 +2960,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '6c7843fcc3e9d3d0e0133bec050131cd'
+                        key: {
+                            sys_ui_section: '3885ee30c329d3d0e0133bec05013177'
+                            element: 'auto_register_presence'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '6e52c78be70d4203800c5a1742ceaa72'
                         key: {
@@ -2244,6 +3013,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: '6e9f4bea52b74fd4bc161620f5773781'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: '6ebe6c20883942f8b849c4a1cb1e95c9'
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
@@ -2270,6 +3048,21 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '6f04ae214a2e4eefb66f3f45ff78260b'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '71e647a4b03840be98807f5f0a47f3a0'
+                        key: {
+                            name: 'x_2226902_nasaq_water_sewerage_entity'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '71e9332ba73c4ed597b34b570eed65e4'
                         key: {
@@ -2285,6 +3078,29 @@ declare global {
                             name: 'x_2226902_nasaq_entity'
                             element: 'entity_category'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '72f8127d03cc4d28869ca74cfc9116d4'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
                         }
                     },
                     {
@@ -2325,7 +3141,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '755c62f5717f41ad98a79458dd37f94d'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -2409,6 +3225,38 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '7879ccb43a444b28993f8887bb201eff'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'parent_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '78c5215e09f64074b0c1b21d9ce0b104'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
+                            element: 'district'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '78ec43ffc399df50eb78961d05013141'
                         key: {
@@ -2481,6 +3329,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '7cbc43e82279478abac84bccbe32b334'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '7cd0c53cc3a95790eb78961d0501312d'
                         key: {
@@ -2499,6 +3355,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'depth_order'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '7cf6866b2a52403c9089216557802d5f'
+                        key: {
+                            name: 'x_2226902_nasaq_water_sewerage_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -2549,7 +3413,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '809ab84865304304a2a676e6417df950'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -2584,7 +3448,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '81f95e2f3a5a428787a2cedc5f81158e'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -2610,6 +3474,13 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'backfill_status'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '831220e21edb4afdbcde23fe1113009f'
+                        key: {
+                            name: 'x_2226902_nasaq_telecom_entity'
                         }
                     },
                     {
@@ -2664,6 +3535,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: '867f887beda24faabd26bee54ce6f42b'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_lv_entity'
+                            element: 'entity_category'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '88a2d21f9b2b4836849696b92cdece20'
                         key: {
@@ -2690,7 +3569,7 @@ declare global {
                     {
                         table: 'sys_choice_set'
                         id: '8b6d582fc3d91f50eb78961d050131db'
-                        deleted: false
+                        deleted: true
                         key: {
                             name: 'x_2226902_nasaq_nsq_entity'
                             element: 'entity_category'
@@ -2793,7 +3672,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '91edeb48c3a95390eb78961d05013182'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -2845,6 +3724,13 @@ declare global {
                             name: 'x_2226902_nasaq_request_approval'
                             element: 'approval_round'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '9402e8fb61be4634928b04efa3566f9a'
+                        key: {
+                            name: 'x_2226902_nasaq_dispute'
                         }
                     },
                     {
@@ -2942,7 +3828,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '95edeb48c3a95390eb78961d05013187'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -3016,6 +3902,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: '98867851b28e4695a051614e339a9653'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_lv_entity'
+                        }
+                    },
+                    {
                         table: 'sys_ui_list_element'
                         id: '997a7300c32d5390eb78961d0501319a'
                         key: {
@@ -3051,7 +3944,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '99edeb48c3a95390eb78961d05013185'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -3081,6 +3974,29 @@ declare global {
                             }
                             element: 'activity.xml'
                             position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '9a065e4949f7490882d59a71e1f28f09'
+                        key: {
+                            list_id: {
+                                id: 'bd1c4a447f7d41eca79560de029bc2ab'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: '342af5aeecbc43e1849726f8837dd3ba'
+                                        key: {
+                                            name: 'sys_ref_list'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
                         }
                     },
                     {
@@ -3132,11 +4048,41 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_db_object'
+                        id: '9c87dcbeb3814290a6012334ee560ba0'
+                        key: {
+                            name: 'x_2226902_nasaq_telecom_entity'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '9c9a77a433f648d588374ee14f4c0e8e'
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'approver_only'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '9ce2c0d9b4414b8684d01257efd5adb3'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -3151,7 +4097,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '9cfbe0f1c3af4ba9a6bf145ac34112d2'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -3200,7 +4146,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '9dd30359259f488ebd161c1a0373e56e'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -3223,7 +4169,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '9dedeb48c3a95390eb78961d05013183'
-                        deleted: false
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -3236,6 +4182,48 @@ declare global {
                             }
                             element: 'depth_order'
                             position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '9dee56c8b1af430fad3010499bac33c9'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'entity_code'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: '9e84622976f64f60bb07166e548533b0'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
+                            element: 'approver_only'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '9f01b23a3bbb4773ae6d2e3cc1fa46c7'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'pressure_tier'
+                            value: 'medium'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                     {
@@ -3288,6 +4276,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: 'a3e2689fa37c4434bb61518e29face4e'
+                        key: {
+                            list_id: {
+                                id: 'b8b4c458e5324aeebf44338f186025d2'
+                                key: {
+                                    name: 'x_2226902_nasaq_roads_entity'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'covered_districts'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'a46370266a5b4e8e8f0a2a0bb8eb1424'
                         key: {
@@ -3296,6 +4307,14 @@ declare global {
                             value: 'rework_required'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: 'a52eb3f321324e05adee683d827d5e00'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_distribution_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -3328,6 +4347,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'a5fc359cceb542a281c3c787d18524ac'
+                        key: {
+                            name: 'x_2226902_nasaq_water_sewerage_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'a636977d17bb43bcb09945b171271e34'
                         deleted: true
                         key: {
@@ -3341,6 +4368,15 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'breach_clear_reason'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'a6cad1e517dc4c0cb3be7e27d6f826b6'
+                        key: {
+                            name: 'x_2226902_nasaq_telecom_entity'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -3378,6 +4414,25 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'ace66a58528d4eb48f1656fd977da41e'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'add2067d5c4040b286e91e37540e5f06'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'pressure_tier'
+                            value: 'low'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_ui_section'
                         id: 'ae2951b7c39d9f50eb78961d05013163'
                         key: {
@@ -3393,6 +4448,22 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: 'aee80d2f6f7841b89b0aef6e1e92b0a3'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_distribution_entity'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: 'af47cd454b3b438781f97e07df2aae70'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: 'afa70d67c3115f50eb78961d05013169'
                         deleted: true
@@ -3404,6 +4475,13 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: 'b05effc028c34daf9dbd672408c5fbb8'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
                         }
                     },
                     {
@@ -3443,6 +4521,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: 'b378078ec0f84629882f8355c714adb3'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_hv_entity'
+                        }
+                    },
+                    {
                         table: 'sys_db_object'
                         id: 'b3c0453cc3a95790eb78961d050131f0'
                         key: {
@@ -3468,6 +4553,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_index'
+                        id: 'b4c4f281c74542daa1ddcff2301ae42a'
+                        key: {
+                            logical_table_name: 'x_2226902_nasaq_armed_forces_entity'
+                            col_name_string: 'district'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'b6586a1e4846461d917be6b11984a547'
                         key: {
@@ -3476,6 +4569,32 @@ declare global {
                             value: 'admin_correction'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'b705f90a21044247a34ad7de561e7887'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
+                            element: 'district'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: 'b8b4c458e5324aeebf44338f186025d2'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
                         }
                     },
                     {
@@ -3493,6 +4612,15 @@ declare global {
                             name: 'x_2226902_nasaq_district'
                             element: 'number'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ba388bbcc3e9d3d0e0133bec050131c7'
+                        key: {
+                            sys_ui_section: '523e3a0cc3a59f90e0133bec0501312f'
+                            element: 'auto_register_presence'
+                            position: '3'
                         }
                     },
                     {
@@ -3545,6 +4673,32 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list'
+                        id: 'bd1c4a447f7d41eca79560de029bc2ab'
+                        key: {
+                            name: 'x_2226902_nasaq_district'
+                            view: {
+                                id: '342af5aeecbc43e1849726f8837dd3ba'
+                                key: {
+                                    name: 'sys_ref_list'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'be388bbcc3e9d3d0e0133bec050131c5'
+                        key: {
+                            sys_ui_section: '523e3a0cc3a59f90e0133bec0501312f'
+                            element: 'entity_category'
+                            position: '1'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'be6cd250c87b47b6bcd4420264e4448a'
                         key: {
@@ -3588,6 +4742,13 @@ declare global {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'is_emergency'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: 'c0669918903b4259ba1ffb9d2da60a6d'
+                        key: {
+                            name: 'x_2226902_nasaq_petroleum_entity'
                         }
                     },
                     {
@@ -3678,6 +4839,28 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'project_prefix'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'c2c879e8f2f44902a9b038c3c034d236'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            element: 'district'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: 'c359f0397eec4cbcbe05057f9a8da471'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_mv_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: 'c484deddec0b4d5388a385b53383de34'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_hv_entity'
                         }
                     },
                     {
@@ -3968,6 +5151,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'd3188593067f43c392c9798a5a1058e7'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_hv_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'd43b59fbc39d9f50eb78961d0501316a'
                         key: {
@@ -3999,6 +5190,15 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_nsq_entity'
                             col_name_string: 'parent_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd512b65a08c04748907fdaf6579add09'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -4052,6 +5252,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: 'd70dcc2abf68444e96d3a18910146802'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_mv_entity'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'd7691dd99ded4087bad557703caaeee7'
                         key: {
@@ -4065,6 +5274,15 @@ declare global {
                         key: {
                             logical_table_name: 'x_2226902_nasaq_street_entity_presence'
                             col_name_string: 'entity'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd7e79ffdc2ce41579f55b6518b1d42ee'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -4127,7 +5345,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'd92649d535de46418107ff1e84b4e271'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -4165,6 +5383,22 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: 'db885d5876114a478a98fb05c0b858dc'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'db8df5dbdfb1457686696592ee9fa509'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'pressure_tier'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'db95d2e65efd4a39a57d928353e83d24'
                         key: {
@@ -4176,7 +5410,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'dbd4ddc3a3ee4891837afe036a19c2b4'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -4245,7 +5479,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'de6c7cbb28544c718615e316b92e6b5b'
-                        deleted: true
+                        deleted: false
                         key: {
                             sys_ui_section: {
                                 id: '613137bbc39ddf50eb78961d050131a1'
@@ -4279,6 +5513,14 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_street_entity_presence'
                             element: 'entity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: 'e16f96d533df40ff913ea2b8c6d95e2f'
+                        key: {
+                            name: 'x_2226902_nasaq_petroleum_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -4325,12 +5567,35 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: 'e298f26e2b25422caa52dfacdccb101d'
+                        key: {
+                            name: 'x_2226902_nasaq_gas_entity'
+                            element: 'auto_register_presence'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'e2bb86b076404297b794737a11eea723'
                         key: {
                             name: 'x_2226902_nasaq_excavation_request'
                             element: 'extension_reason'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'e3e1ba5d640b4454a02ab3a1b5146cdf'
+                        key: {
+                            name: 'x_2226902_nasaq_telecom_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: 'e65292efbaa546baaeb48fb53c7b7689'
+                        key: {
+                            name: 'x_2226902_nasaq_armed_forces_entity'
                         }
                     },
                     {
@@ -4388,6 +5653,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'e87843fcc3e9d3d0e0133bec050131ce'
+                        key: {
+                            sys_ui_section: '3885ee30c329d3d0e0133bec05013177'
+                            element: 'district'
+                            position: '3'
+                        }
+                    },
+                    {
                         table: 'sys_index'
                         id: 'e9a3c0c7f3f0439fb926d08aee86ab2d'
                         key: {
@@ -4409,6 +5683,29 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq_entity'
                             element: 'entity_category'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'ea90fffbc4914d92a541f969633b3515'
+                        key: {
+                            list_id: {
+                                id: '52b0e4c061964c999ee4387d36b875e0'
+                                key: {
+                                    name: 'x_2226902_nasaq_district'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
                         }
                     },
                     {
@@ -4462,6 +5759,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary_override'
+                        id: 'eb74a0d73d644010b09a443d7221d6fb'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            element: 'approver_only'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: 'eb7c0e34c3e19790eb78961d05013135'
                         key: {
@@ -4472,6 +5777,24 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'ebe44c11caa54507ac7ae0f7e88cd0ba'
+                        key: {
+                            name: 'x_2226902_nasaq_roads_entity'
+                            element: 'district'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'ec7843fcc3e9d3d0e0133bec050131cc'
+                        key: {
+                            sys_ui_section: '3885ee30c329d3d0e0133bec05013177'
+                            element: 'approver_only'
+                            position: '1'
                         }
                     },
                     {
@@ -4693,6 +6016,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: 'fae658f6f5fa4c05bc920b23635dcdeb'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_mv_entity'
+                            element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: 'fc58711bf78a4e71a3471775284ee228'
                         key: {
                             name: 'x_2226902_nasaq_street'
@@ -4710,6 +6041,14 @@ declare global {
                                     name: 'x_2226902_nasaq.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: 'fcf985f7d1844ee09749fbcc8546d343'
+                        key: {
+                            name: 'x_2226902_nasaq_idsc_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
@@ -4733,6 +6072,14 @@ declare global {
                         id: 'fdd455ffc35d9f50eb78961d050131a5'
                         key: {
                             name: 'x_2226902_nasaq_entity'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary_override'
+                        id: 'fde1f760e2014ac4a5ad9b2c8567d37c'
+                        key: {
+                            name: 'x_2226902_nasaq_electricity_transmission_mv_entity'
+                            element: 'entity_category'
                         }
                     },
                     {
